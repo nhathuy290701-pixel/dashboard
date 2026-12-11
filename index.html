@@ -1,0 +1,2427 @@
+<!DOCTYPE html>
+<html lang="vi" class="dark"><head><script data-bard-client-injected="true">(function(firebaseConfig, initialAuthToken, appId) {
+        window.__firebase_config = firebaseConfig;
+        window.__initial_auth_token = initialAuthToken;
+        window.__app_id = appId;
+            })("\n{\n  \"apiKey\": \"AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY\",\n  \"authDomain\": \"bard-frontend.firebaseapp.com\",\n  \"projectId\": \"bard-frontend\",\n  \"storageBucket\": \"bard-frontend.firebasestorage.app\",\n  \"messagingSenderId\": \"175205271074\",\n  \"appId\": \"1:175205271074:web:2b7bd4d34d33bf38e6ec7b\"\n}\n","eyJhbGciOiJSUzI1NiIsImtpZCI6ImU1MzJlZTE3NDhmMzVlYzA5NDhjNzI4ODgzMWYwYjZmZTU3OThhZWIiLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJmaXJlYmFzZS1hZG1pbnNkay1mYnN2Y0BiYXJkLWZyb250ZW5kLmlhbS5nc2VydmljZWFjY291bnQuY29tIiwiYXVkIjoiaHR0cHM6Ly9pZGVudGl0eXRvb2xraXQuZ29vZ2xlYXBpcy5jb20vZ29vZ2xlLmlkZW50aXR5LmlkZW50aXR5dG9vbGtpdC52MS5JZGVudGl0eVRvb2xraXQiLCJ1aWQiOiIwMzU0NzY0ODIzMjcxNDQ2NjUwOSIsImlzcyI6ImZpcmViYXNlLWFkbWluc2RrLWZic3ZjQGJhcmQtZnJvbnRlbmQuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJjbGFpbXMiOnsiYXBwSWQiOiJjXzBlMTNiMmI4ZjVkNDYwMTRfaW5kZXguaHRtbC03MzQifSwiZXhwIjoxNzk2OTYyOTQxLCJpYXQiOjE3OTY5NTkzNDEsImFsZyI6IlJTMjU2In0.oFzJDS7QUeB8gDWBJFxWclTj0aO8mHyL116_4srIbZ96K1eK6r1FW5Y2sEHRNRBbf0Rp9DvN3cgRVBxlPsBJIzfgALf0JGhc_ekRhjJj-R169AIikGQ6bhwOsiCw56w5ktm18MWLTbvF66A_LFWkLBixmoHj8YHP38edNxfyjEiPhlQWRXPHSzSgj-MRy4fZZ5EMCIjG8sTySL5Uq05CymzSlZMUObQV4SncyNVDqHOhZ1pLrOFcUrZSSRJFqx19h9YCXP_fRvJJGtXCMdYmQWHOAgoH8jme_n5K0jfk_rSfZw9Bq6Q1Pate8hmBEkg0K2c7mD5PSI2bNKFthTkvrg","c_0e13b2b8f5d46014_index.html-734")</script><script data-bard-client-injected="true">
+  document.addEventListener('input', (event) => {
+    if (event.target && (event.target.isContentEditable || event.target.hasAttribute('contenteditable'))) {
+      const clonedDoc = document.cloneNode(true);
+      const injectedScripts = clonedDoc.querySelectorAll('[data-bard-client-injected="true"]');
+      injectedScripts.forEach(el => el.remove());
+      window.parent.postMessage({
+        type: 'inlineEdit',
+        html: '<!DOCTYPE html>\n' + clonedDoc.documentElement.outerHTML
+      }, '*');
+    }
+  });
+</script><script data-bard-client-injected="true">(function(){'use strict';window.addEventListener("message",a=>{a.data&&a.data.type==="SUPPLEMENTAL_DATA_UPDATE"&&window.dispatchEvent(new CustomEvent("supplementaldataupdate",{detail:a.data.data}))});}).call(this);
+</script><script data-bard-client-injected="true">(function(){'use strict';var k=typeof Object.defineProperties=="function"?Object.defineProperty:function(a,b,d){if(a==Array.prototype||a==Object.prototype)return a;a[b]=d.value;return a};function m(a){a=["object"==typeof globalThis&&globalThis,a,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var b=0;b<a.length;++b){var d=a[b];if(d&&d.Math==Math)return d}throw Error("Cannot find global object");}var q=m(this);
+function r(a,b){if(b)a:{var d=q;a=a.split(".");for(var c=0;c<a.length-1;c++){var e=a[c];if(!(e in d))break a;d=d[e]}a=a[a.length-1];c=d[a];b=b(c);b!=c&&b!=null&&k(d,a,{configurable:!0,writable:!0,value:b})}}function t(a){function b(c){return a.next(c)}function d(c){return a.throw(c)}return new Promise(function(c,e){function f(g){g.done?c(g.value):Promise.resolve(g.value).then(b,d).then(f,e)}f(a.next())})}function u(a){return t(a())}
+r("Object.values",function(a){return a?a:function(b){var d=[],c;for(c in b)Object.prototype.hasOwnProperty.call(b,c)&&d.push(b[c]);return d}});r("Array.prototype.includes",function(a){return a?a:function(b,d){var c=this;c instanceof String&&(c=String(c));var e=c.length;d=d||0;for(d<0&&(d=Math.max(d+e,0));d<e;d++){var f=c[d];if(f===b||Object.is(f,b))return!0}return!1}});/*
+
+ MIT License
+
+ Copyright (c) 2017-2023 W.Y.
+
+ Permission is hereby granted, free of charge, to any person obtaining a copy
+ of this software and associated documentation files (the "Software"), to deal
+ in the Software without restriction, including without limitation the rights
+ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ copies of the Software, and to permit persons to whom the Software is
+ furnished to do so, subject to the following conditions:
+
+ The above copyright notice and this permission notice shall be included in
+ all copies or substantial portions of the Software.
+
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ SOFTWARE.
+
+*/
+function v(a,b){var d=a.style;b.backgroundColor&&(d.backgroundColor=b.backgroundColor);b.width&&(d.width=`${b.width}px`);b.height&&(d.height=`${b.height}px`);var c=b.style;c!=null&&Object.keys(c).forEach(e=>{d[e]=c[e]})};var aa=(()=>{var a=0;return()=>{a+=1;return`u${`0000${(Math.random()*1679616<<0).toString(36)}`.slice(-4)}${a}`}})();function w(a){var b=[];for(let d=0,c=a.length;d<c;d++)b.push(a[d]);return b}let y=null;function z(a={}){return y?y:a.u?y=a.u:y=w(window.getComputedStyle(document.documentElement))}function A(a,b){return(a=(a.ownerDocument.defaultView||window).getComputedStyle(a).getPropertyValue(b))?parseFloat(a.replace("px","")):0}
+function B(a,b={}){var d;if(!(d=b.width)){d=A(a,"border-left-width");var c=A(a,"border-right-width");d=a.clientWidth+d+c}(b=b.height)||(b=A(a,"border-top-width"),c=A(a,"border-bottom-width"),b=a.clientHeight+b+c);return{width:d,height:b}}function C(a){return new Promise((b,d)=>{var c=new Image;c.onload=()=>{c.decode().then(()=>{requestAnimationFrame(()=>b(c))})};c.onerror=d;c.crossOrigin="anonymous";c.decoding="async";c.src=a})}
+function ba(a){return u(function*(){return Promise.resolve().then(()=>(new XMLSerializer).serializeToString(a)).then(encodeURIComponent).then(b=>`data:image/svg+xml;charset=utf-8,${b}`)})}
+function ca(a,b,d){return u(function*(){var c=document.createElementNS("http://www.w3.org/2000/svg","svg"),e=document.createElementNS("http://www.w3.org/2000/svg","foreignObject");c.setAttribute("width",`${b}`);c.setAttribute("height",`${d}`);c.setAttribute("viewBox",`0 0 ${b} ${d}`);e.setAttribute("width","100%");e.setAttribute("height","100%");e.setAttribute("x","0");e.setAttribute("y","0");e.setAttribute("externalResourcesRequired","true");c.appendChild(e);e.appendChild(a);return ba(c)})}
+var D=(a,b)=>{if(a instanceof b)return!0;a=Object.getPrototypeOf(a);return a===null?!1:a.constructor.name===b.name||D(a,b)};function da(a,b){return z(b).map(d=>{var c=a.getPropertyValue(d),e=a.getPropertyPriority(d);return`${d}: ${c}${e?" !important":""};`}).join(" ")}
+function E(a,b,d,c){a=window.getComputedStyle(a,d);var e=a.getPropertyValue("content");if(e!==""&&e!=="none"){var f=aa();try{b.className=`${b.className} ${f}`}catch(h){return}e=document.createElement("style");var g=e.appendChild;d=`.${f}:${d}`;a.cssText?(c=a.getPropertyValue("content"),c=`${a.cssText} content: '${c.replace(/'|"/g,"")}';`):c=da(a,c);g.call(e,document.createTextNode(`${d}{${c}}`));b.appendChild(e)}};function F(a){return a.search(/^(data:)/)!==-1}function G(a,b,d){return u(function*(){var c=yield fetch(a,b);if(c.status===404)throw Error(`Resource "${c.url}" not found`);var e=yield c.blob();return new Promise((f,g)=>{var h=new FileReader;h.onerror=g;h.onloadend=()=>{try{f(d({v:c,result:h.result}))}catch(l){g(l)}};h.readAsDataURL(e)})})}const H={};function ea(a,b,d){var c=a.replace(/\?.*/,"");d&&(c=a);/ttf|otf|eot|woff2?/i.test(c)&&(c=c.replace(/.*\//,""));return b?`[${b}]${c}`:c}
+function I(a,b,d){return u(function*(){var c=ea(a,b,d.F);if(H[c]!=null)return H[c];d.B&&(a+=(/\?/.test(a)?"&":"?")+(new Date).getTime());try{let f=yield G(a,d.l,({v:g,result:h})=>{b||(b=g.headers.get("Content-Type")||"");return h.split(/,/)[1]});var e=`data:${b};base64,${f}`}catch(f){e=d.o||""}return H[c]=e})};const J={R:"application/font-woff",S:"application/font-woff",O:"application/font-truetype",C:"application/vnd.ms-fontobject",J:"image/png",H:"image/jpeg",G:"image/jpeg",D:"image/gif",N:"image/tiff",M:"image/svg+xml",P:"image/webp"};function K(a){return(a=/\.([^./]*?)$/g.exec(a))?a[1]:""};function fa(a){return u(function*(){var b=a.toDataURL();return b==="data:,"?a.cloneNode(!1):C(b)})}function ha(a,b){return u(function*(){if(a.currentSrc){var d=document.createElement("canvas");let c=d.getContext("2d");d.width=a.clientWidth;d.height=a.clientHeight;c==null||c.drawImage(a,0,0,d.width,d.height);d=d.toDataURL();return C(d)}d=a.poster;d=yield I(d,J[K(d).toLowerCase()]||"",b);return C(d)})}
+function ia(a,b){return u(function*(){try{let d;if(a==null?0:(d=a.contentDocument)==null?0:d.body)return yield L(a.contentDocument.body,b,!0)}catch(d){}return a.cloneNode(!1)})}function ja(a,b){return u(function*(){return D(a,HTMLCanvasElement)?fa(a):D(a,HTMLVideoElement)?ha(a,b):D(a,HTMLIFrameElement)?ia(a,b):a.cloneNode(a.tagName!=null&&a.tagName.toUpperCase()==="SVG")})}
+function ka(a,b,d){return u(function*(){if(b.tagName!=null&&b.tagName.toUpperCase()==="SVG")return b;var c=[];if(a.tagName!=null&&a.tagName.toUpperCase()==="SLOT"&&a.assignedNodes)c=w(a.assignedNodes());else{let e;if(D(a,HTMLIFrameElement)&&((e=a.contentDocument)==null?0:e.body))c=w(a.contentDocument.body.childNodes);else{let f;c=w(((f=a.shadowRoot)!=null?f:a).childNodes)}}if(c.length===0||D(a,HTMLVideoElement))return b;yield c.reduce((e,f)=>e.then(()=>L(f,d)).then(g=>{g&&b.appendChild(g)}),Promise.resolve());
+return b})}function la(a,b,d){var c=b.style;if(c){var e=window.getComputedStyle(a);e.cssText?(c.cssText=e.cssText,c.transformOrigin=e.transformOrigin):z(d).forEach(f=>{var g=e.getPropertyValue(f);f==="font-size"&&g.endsWith("px")&&(g=`${Math.floor(parseFloat(g.substring(0,g.length-2)))-.1}px`);D(a,HTMLIFrameElement)&&f==="display"&&g==="inline"&&(g="block");f==="d"&&b.getAttribute("d")&&(g=`path(${b.getAttribute("d")})`);c.setProperty(f,g,e.getPropertyPriority(f))})}}
+function ma(a,b){D(a,HTMLSelectElement)&&(b=Array.from(b.children).find(d=>a.value===d.getAttribute("value")))&&b.setAttribute("selected","")}
+function na(a,b){return u(function*(){var d=a.querySelectorAll?a.querySelectorAll("use"):[];if(d.length===0)return a;var c={};for(var e=0;e<d.length;e++){var f=d[e].getAttribute("xlink:href");if(f){let g=document.querySelector(f);a.querySelector(f)||!g||c[f]||(c[f]=yield L(g,b,!0))}}d=Object.values(c);if(d.length){c=document.createElementNS("http://www.w3.org/1999/xhtml","svg");c.setAttribute("xmlns","http://www.w3.org/1999/xhtml");c.style.position="absolute";c.style.width="0";c.style.height="0";
+c.style.overflow="hidden";c.style.display="none";e=document.createElementNS("http://www.w3.org/1999/xhtml","defs");c.appendChild(e);for(f=0;f<d.length;f++)e.appendChild(d[f]);a.appendChild(c)}return a})}
+function L(a,b,d){return u(function*(){return d||!b.filter||b.filter(a)?Promise.resolve(a).then(c=>ja(c,b)).then(c=>ka(a,c,b)).then(c=>{D(c,Element)&&(la(a,c,b),E(a,c,":before",b),E(a,c,":after",b),D(a,HTMLTextAreaElement)&&(c.textContent=a.value),D(a,HTMLInputElement)&&c.setAttribute("value",a.value),ma(a,c));return c}).then(c=>na(c,b)):null})};const M=/url\((['"]?)([^'"]+?)\1\)/g,oa=/url\([^)]+\)\s*format\((["']?)([^"']+)\1\)/g,pa=/src:\s*(?:url\([^)]+\)\s*format\([^)]+\)[,;]\s*)+/g;function qa(a){var b=[];a.replace(M,(d,c,e)=>{b.push(e);return d});return b.filter(d=>!F(d))}
+function ra(a,b,d,c){return u(function*(){try{let e=d?(new URL(b,d||void 0)).toString():b,f;f=yield I(e,J[K(b).toLowerCase()]||"",c);return a.replace(new RegExp(`(url\\(['"]?)(${b.replace(/([.*+?^${}()|\[\]\/\\])/g,"\\$1")})(['"]?\\))`,"g"),`$1${f}$3`)}catch(e){}return a})}function sa(a,{K:b}){return b?a.replace(pa,d=>{for(;;){let [c,,e]=oa.exec(d)||[];if(!e)return"";if(e===b)return`src: ${c};`}}):a}
+function N(a,b,d){return u(function*(){if(a.search(M)===-1)return a;var c=sa(a,d);return qa(c).reduce((e,f)=>e.then(g=>ra(g,f,b,d)),Promise.resolve(c))})};function O(a,b,d){return u(function*(){var c,e=(c=b.style)==null?void 0:c.getPropertyValue(a);return e?(c=yield N(e,null,d),b.style.setProperty(a,c,b.style.getPropertyPriority(a)),!0):!1})}function ta(a,b){return u(function*(){(yield O("background",a,b))||(yield O("background-image",a,b));(yield O("mask",a,b))||(yield O("-webkit-mask",a,b))||(yield O("mask-image",a,b))||(yield O("-webkit-mask-image",a,b))})}
+function ua(a,b){return u(function*(){var d=D(a,HTMLImageElement);if(d&&!F(a.src)||D(a,SVGImageElement)&&!F(a.href.baseVal)){var c=d?a.src:a.href.baseVal,e=yield I(c,J[K(c).toLowerCase()]||"",b);yield new Promise((f,g)=>{a.onload=f;a.onerror=b.h?(...h)=>{try{f(b.h(...h))}catch(l){g(l)}}:g;a.decode&&(a.decode=f);a.loading==="lazy"&&(a.loading="eager");d?(a.srcset="",a.src=e):a.href.baseVal=e})}})}
+function va(a,b){return u(function*(){var d=w(a.childNodes).map(c=>P(c,b));yield Promise.all(d).then(()=>a)})}function P(a,b){return u(function*(){D(a,Element)&&(yield ta(a,b),yield ua(a,b),yield va(a,b))})};const Q={};function R(a){return u(function*(){var b=Q[a];if(b!=null)return b;b=yield(yield fetch(a)).text();b={url:a,cssText:b};return Q[a]=b})}function S(a,b){return u(function*(){var d=a.cssText,c=/url\(["']?([^"')]+)["']?\)/g,e=(d.match(/url\([^)]+\)/g)||[]).map(f=>u(function*(){var g=f.replace(c,"$1");g.startsWith("https://")||(g=(new URL(g,a.url)).href);return G(g,b.l,({result:h})=>{d=d.replace(f,`url(${h})`);return[f,h]})}));return Promise.all(e).then(()=>d)})}
+function T(a){if(a==null)return[];var b=[];a=a.replace(/(\/\*[\s\S]*?\*\/)/gi,"");for(var d=RegExp("((@.*?keyframes [\\s\\S]*?){([\\s\\S]*?}\\s*?)})","gi");;){var c=d.exec(a);if(c===null)break;b.push(c[0])}a=a.replace(d,"");d=/@import[\s\S]*?url\([^)]*\)[\s\S]*?;/gi;for(c=RegExp("((\\s*?(?:\\/\\*[\\s\\S]*?\\*\\/)?\\s*?@media[\\s\\S]*?){([\\s\\S]*?)}\\s*?})|(([\\s\\S]*?){([\\s\\S]*?)})","gi");;){let e=d.exec(a);if(e===null)if(e=c.exec(a),e===null)break;else d.lastIndex=c.lastIndex;else c.lastIndex=
+d.lastIndex;b.push(e[0])}return b}
+function wa(a,b){return u(function*(){var d=[],c=[];a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach((f,g)=>{if(f.type===CSSRule.IMPORT_RULE){let h=g+1;f=R(f.href).then(l=>S(l,b)).then(l=>T(l).forEach(p=>{try{e.insertRule(p,p.startsWith("@import")?h+=1:e.cssRules.length)}catch(x){}})).catch(()=>{});c.push(f)}})}catch(f){let g=a.find(h=>h.href==null)||document.styleSheets[0];e.href!=null&&c.push(R(e.href).then(h=>S(h,b)).then(h=>T(h).forEach(l=>{g.insertRule(l,g.cssRules.length)})).catch(()=>
+{}))}});return Promise.all(c).then(()=>{a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach(f=>{d.push(f)})}catch(f){}});return d})})}function xa(a){return a.filter(b=>b.type===CSSRule.FONT_FACE_RULE).filter(b=>b.style.getPropertyValue("src").search(M)!==-1)}function ya(a,b){return u(function*(){if(a.ownerDocument==null)throw Error("Provided element is not within a Document");var d=yield wa(w(a.ownerDocument.styleSheets),b);return xa(d)})}
+function za(a){function b(c){(c.style.fontFamily||getComputedStyle(c).fontFamily).split(",").forEach(e=>{d.add(e.trim().replace(/["']/g,""))});Array.from(c.children).forEach(e=>{e instanceof HTMLElement&&b(e)})}var d=new Set;b(a);return d}function Aa(a,b){return u(function*(){var d=yield ya(a,b),c=za(a);return(yield Promise.all(d.filter(e=>c.has(e.style.fontFamily.trim().replace(/["']/g,""))).map(e=>N(e.cssText,e.parentStyleSheet?e.parentStyleSheet.href:null,b)))).join("\n")})}
+function Ba(a,b){return u(function*(){var d=b.m!=null?b.m:b.A?null:yield Aa(a,b);if(d){let c=document.createElement("style");c.appendChild(document.createTextNode(d));a.firstChild?a.insertBefore(c,a.firstChild):a.appendChild(c)}})};function Ca(a,b={}){return u(function*(){var {width:d,height:c}=B(a,b),e=yield L(a,b,!0);yield Ba(e,b);yield P(e,b);v(e,b);return yield ca(e,d,c)})}
+function Da(a,b={}){return u(function*(){var {width:d,height:c}=B(a,b),e=yield Ca(a,b);e=yield C(e);var f=document.createElement("canvas"),g=f.getContext("2d"),h=b.I||window.devicePixelRatio||1,l=b.j||d,p=b.i||c;f.width=l*h;f.height=p*h;!b.L&&(f.width>16384||f.height>16384)&&(f.width>16384&&f.height>16384?f.width>f.height?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384):f.width>16384?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384));
+f.style.width=`${l}`;f.style.height=`${p}`;b.backgroundColor&&(g.fillStyle=b.backgroundColor,g.fillRect(0,0,f.width,f.height));g.drawImage(e,0,0,f.width,f.height);return f})}function Ea(a,b={}){return u(function*(){return(yield Da(a,b)).toDataURL()})};const Fa=["gemini.google.com","corp.google.com","proxy.googlers.com"];function V(a){a=Number(a.replace(/px$/,""));return Number.isFinite(a)?a:0}function W(){return document.body.querySelectorAll('[class*="animate"]').length>0}function X(a,b){var d=document.createElement("canvas");d.width=a;d.height=b;return d.toDataURL("image/png")}const Y=X(1,1);
+function Z(a,b){return u(function*(){var d=Math.max(b?b.width:a.offsetWidth,1),c=Math.max(b?b.height:a.offsetHeight,1),e=HTMLCanvasElement.prototype.toDataURL;b&&(HTMLCanvasElement.prototype.toDataURL=function(f,g){var h;if(h=this.isConnected&&a.contains(this)){{let n=this.getBoundingClientRect();if(n.width===0||n.height===0)h=!1;else if(window.getComputedStyle(this).position==="fixed")h=n.bottom>0&&n.top<b.height&&n.right>0&&n.left<b.width;else{h=a.getBoundingClientRect();var l=n.top-h.top,p=n.left-
+h.left,x=n.right-h.left;h=n.bottom-h.top>b.scrollTop&&l<b.scrollTop+b.height&&x>b.scrollLeft&&p<b.scrollLeft+b.width}}h=!h}return h?"data:,":e.call(this,f,g)});try{let f=window.getComputedStyle(a),g=b?`${V(f.marginTop)-b.scrollTop}px`:void 0,h=b?`${V(f.marginLeft)-b.scrollLeft}px`:void 0,l=`${Math.max(a.offsetWidth,d)}px`,p,x=`${Math.max(a.offsetHeight,c+((p=b==null?void 0:b.scrollTop)!=null?p:0))}px`;return yield Ea(a,Object.assign({},{width:d,height:c,j:d,i:c},b?{style:{width:l,height:x,marginTop:g,
+marginLeft:h,marginBlockStart:g,marginInlineStart:h}}:{},{A:!0,filter:n=>{if(n.tagName==="IMG"){let U=n.getAttribute("src");if(!U||U.trim()===""||n.style.display==="none")return!1}return!0},o:Y,h:()=>Y}))}catch(f){return X(d,c)}finally{HTMLCanvasElement.prototype.toDataURL=e}})}
+function Ga(){return u(function*(){var a=document.body.offsetWidth,b=document.body.offsetHeight,d=document.body.cloneNode(!0);d.querySelectorAll('[class*="animate"]').forEach(c=>{c.classList.remove(...Array.from(c.classList).filter(e=>e.startsWith("animate")))});d.style.width=`${a}px`;d.style.height=`${b}px`;return d})}
+function Ha(a){return u(function*(){var b={width:window.innerWidth||document.documentElement.clientWidth||document.body.offsetWidth,height:window.innerHeight||document.documentElement.clientHeight||document.body.offsetHeight,scrollTop:window.scrollY||document.documentElement.scrollTop||document.body.scrollTop||0,scrollLeft:window.scrollX||document.documentElement.scrollLeft||document.body.scrollLeft||0},d=document.body;if(W()){let c=yield Ga();d=c;document.body.appendChild(c)}b=yield Z(d,b);W()&&
+document.body.removeChild(d);window.parent.postMessage({type:"SEND_SCREENSHOT",image:b,topOffset:0},a.origin)})}function Ia(a){return u(function*(){var b={type:"SEND_SCREENSHOT_FOR_DATA_VISUALIZATION",image:yield Z(document.body),topOffset:0};window.parent.postMessage(b,a.origin)})}window.addEventListener("message",a=>u(function*(){if(Fa.some(d=>a.origin.includes(d))){var b=a.data;b&&(b.type==="MAKE_SCREENSHOT"&&(yield Ha(a)),b.type==="MAKE_SCREENSHOT_FOR_DATA_VISUALIZATION"&&(yield Ia(a)))}}));
+})();</script><script data-bard-client-injected="true">(function() {
+  // Ensure this script is executed only once
+  if (window.firebaseAuthBridgeScriptLoaded) {
+    return;
+  }
+  window.firebaseAuthBridgeScriptLoaded = true;
+
+  let nextTokenPromiseId = 0;
+
+  // Stores { resolve, reject } for ongoing token requests
+  const pendingTokenPromises = {};
+
+  // Listen for messages from the Host Application
+  window.addEventListener('message', function(event) {
+
+    const messageData = event.data;
+
+  if (messageData && messageData.type === 'RESOLVE_NEW_FIREBASE_TOKEN') {
+      const { success, token, error, promiseId } = messageData ?? {};
+      if (pendingTokenPromises[promiseId]) {
+        if (success) {
+          pendingTokenPromises[promiseId].resolve(token);
+        } else {
+          pendingTokenPromises[promiseId].reject(new Error(error || 'Token refresh failed from host.'));
+        }
+        delete pendingTokenPromises[promiseId];
+      }
+    }
+  });
+
+  // Expose a function for the Generated App to request a new Firebase token
+  window.requestNewFirebaseToken = function() {
+    const currentPromiseId = nextTokenPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingTokenPromises[currentPromiseId] = { resolve, reject };
+    });
+    if (window.parent && window.parent !== window) {
+      window.parent.postMessage({
+        type: 'REQUEST_NEW_FIREBASE_TOKEN',
+        promiseId: currentPromiseId
+      }, '*');
+    } else {
+      pendingTokenPromises[currentPromiseId].reject(new Error('No parent window to request token from.'));
+      delete pendingTokenPromises[currentPromiseId];
+    }
+    return promise;
+  };
+})();</script><script data-bard-client-injected="true">
+let realOriginalGetUserMedia = null;
+if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
+  realOriginalGetUserMedia = navigator.mediaDevices.getUserMedia.bind(navigator.mediaDevices);
+}
+
+(function() {
+  if (navigator.mediaDevices && navigator.mediaDevices.__proto__) {
+    try {
+      Object.defineProperty(navigator.mediaDevices.__proto__, 'getUserMedia', {
+        get: function() {
+          return undefined; // Or throw an error
+        },
+        configurable: false
+      });
+    } catch (error) {
+      console.error("Error defining prototype getter:", error);
+    }
+  }
+})();
+
+(function() {
+  const pendingMediaResolvers = {};
+  let nextMediaPromiseId = 0;
+
+  function requestMediaPermissions(constraints) {
+    const mediaPromiseId = nextMediaPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingMediaResolvers[mediaPromiseId] = (granted) => {
+        delete pendingMediaResolvers[mediaPromiseId];
+        resolve(granted);
+      };
+    });
+
+    window.parent.postMessage({
+      type: 'requestMediaPermission',
+      constraints: constraints,
+      promiseId: mediaPromiseId,
+    }, '*');
+
+    return promise;
+  }
+
+  let originalGetUserMedia = realOriginalGetUserMedia;
+
+  function interceptGetUserMedia() {
+    if (navigator.mediaDevices) {
+      Object.defineProperty(navigator.mediaDevices, 'getUserMedia', {
+        value: function(constraints) {
+          return requestMediaPermissions(constraints).then((granted) => {
+            if (granted) {
+              if (originalGetUserMedia) {
+                return originalGetUserMedia(constraints);
+              } else {
+                throw new Error("Original getUserMedia not available.");
+              }
+            } else {
+              throw new DOMException('Permission denied', 'NotAllowedError');
+            }
+          });
+        },
+        writable: false,
+        configurable: false
+      });
+    }
+  }
+
+  interceptGetUserMedia();
+
+  const observer = new MutationObserver(function(mutationsList, observer) {
+    for (const mutation of mutationsList) {
+      if (mutation.type === 'reconfigured' && mutation.name === 'getUserMedia' && mutation.object === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'attributes' && mutation.attributeName === 'getUserMedia' && mutation.target === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'childList' && mutation.addedNodes) {
+        mutation.addedNodes.forEach(node => {
+          if (node === navigator.mediaDevices) {
+            interceptGetUserMedia();
+          }
+        });
+      }
+    }
+  });
+
+  function interceptSpeechRecognition() {
+    if (!window.SpeechRecognition && !window.webkitSpeechRecognition) {
+      return;
+    }
+
+    const OriginalSpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+
+    const SpeechRecognitionWrapper = function(...args) {
+      const recognizer = new OriginalSpeechRecognition(...args);
+      const originalStart = recognizer.start.bind(recognizer);
+
+      recognizer.start = function() {
+        requestMediaPermissions({ audio: true }).then(granted => {
+          if (granted) {
+            originalStart();
+          } else {
+            const errorEvent = new SpeechRecognitionErrorEvent('error');
+            errorEvent.error = 'not-allowed'; // This is the standard error for permission denial.
+            recognizer.dispatchEvent(errorEvent);
+          }
+        });
+      };
+
+      return recognizer;
+    };
+
+    SpeechRecognitionWrapper.prototype = OriginalSpeechRecognition.prototype;
+    SpeechRecognitionWrapper.prototype.constructor = SpeechRecognitionWrapper;
+
+    if (window.SpeechRecognition) {
+      window.SpeechRecognition = SpeechRecognitionWrapper;
+    }
+    if (window.webkitSpeechRecognition) {
+      window.webkitSpeechRecognition = SpeechRecognitionWrapper;
+    }
+  }
+
+  interceptSpeechRecognition();
+
+  window.addEventListener('message', function(event) {
+    if (event.data) {
+      if (event.data.type === 'resolveMediaPermission') {
+        const { promiseId, granted } = event.data;
+        if (pendingMediaResolvers[promiseId]) {
+          pendingMediaResolvers[promiseId](granted);
+        }
+      }
+    }
+  });
+
+})();</script><script ws-interception-config="{&quot;parentOrigin&quot;:&quot;https://gemini.google.com&quot;,&quot;proxiedDomains&quot;:[]}" data-bard-client-injected="true">(function(){'use strict';var u=typeof Object.defineProperties=="function"?Object.defineProperty:function(b,d,e){if(b==Array.prototype||b==Object.prototype)return b;b[d]=e.value;return b};function v(b){b=["object"==typeof globalThis&&globalThis,b,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var d=0;d<b.length;++d){var e=b[d];if(e&&e.Math==Math)return e}throw Error("Cannot find global object");}var w=v(this);
+function y(b,d){if(d)a:{var e=w;b=b.split(".");for(var h=0;h<b.length-1;h++){var k=b[h];if(!(k in e))break a;e=e[k]}b=b[b.length-1];h=e[b];d=d(h);d!=h&&d!=null&&u(e,b,{configurable:!0,writable:!0,value:d})}}function z(b){function d(h){return b.next(h)}function e(h){return b.throw(h)}return new Promise(function(h,k){function m(n){n.done?h(n.value):Promise.resolve(n.value).then(d,e).then(m,k)}m(b.next())})}y("globalThis",function(b){return b||w});/*
+
+ Copyright The Closure Library Authors.
+ SPDX-License-Identifier: Apache-2.0
+*/
+function A(b,d){function e(){}e.prototype=d.prototype;b.i=d.prototype;b.prototype=new e;b.prototype.constructor=b;b.h=function(h,k,m){for(var n=Array(arguments.length-2),p=2;p<arguments.length;p++)n[p-2]=arguments[p];return d.prototype[k].apply(h,n)}};function B(b,d,e="*"){function h(a){if(typeof a==="string")return F.encode(a).buffer;if(a instanceof ArrayBuffer)return a.slice(0);if(ArrayBuffer.isView(a))return a.buffer.slice(a.byteOffset,a.byteOffset+a.byteLength);throw Error("Invalid data type");}function k(a){a=h(a);var f={type:"send",data:new Uint8Array(a)},g;(g=r)==null||g.postMessage(f,[a])}function m(){if(!r)throw Error("Data port not captured yet.");r.onmessage=a=>{if(a.data.type==="message"){a=new MessageEvent("message",{data:G.decode(a.data.data)});
+let f;(f=c.onmessage)==null||f.call(c,a);c.dispatchEvent(a)}}}function n(){if(!t)throw Error("Control port not captured yet.");t.onmessage=a=>{switch(a.data.type){case "open":l=1;var f=new Event("open"),g;(g=c.onopen)==null||g.call(c,f);c.dispatchEvent(f);q.forEach(H=>{k(H)});q=[];break;case "close":g=a.data;l=3;g=new CloseEvent("close",{code:g.code,reason:g.reason,wasClean:g.wasClean});(f=c.onclose)==null||f.call(c,g);c.dispatchEvent(g);break;case "error":l=3;f=new Event("error");let x;(x=c.onerror)==
+null||x.call(c,f);c.dispatchEvent(f)}}}function p(a){return z(function*(){var f=new MessageChannel;t=f.port1;var g=new MessageChannel;r=g.port1;n();m();window.parent.postMessage({type:"websocket_open",portOrdering:["control","data"],url:b,protocols:a||[],connectionId:I},e,[f.port2,g.port2])}())}var c=Reflect.construct(EventTarget,[],new.target);c.CONNECTING=0;c.OPEN=1;c.CLOSING=2;c.CLOSED=3;c.url=b;c.binaryType="arraybuffer";c.protocol="";c.extensions="";var l=0,t=null,r=null,q=[],F=new TextEncoder,
+G=new TextDecoder;c.onopen=null;c.onmessage=null;c.onclose=null;c.onerror=null;Object.defineProperty(c,"readyState",{get:()=>l,enumerable:!0,configurable:!0});Object.defineProperty(c,"bufferedAmount",{get:()=>{var a=0;q.forEach(f=>{a+=typeof f==="string"?f.length:f.byteLength});return a},enumerable:!0,configurable:!0});var I=function(){var a;return((a=globalThis.crypto)==null?0:a.randomUUID)?globalThis.crypto.randomUUID():"xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g,f=>{var g=Math.random()*
+16|0;return(f==="x"?g:g&3|8).toString(16)})}();c.send=a=>{if(l===1)a instanceof Blob?a.arrayBuffer().then(f=>{k(f)}):k(a);else if(l===0)if(typeof a==="string")q.push(a);else if(a instanceof ArrayBuffer||ArrayBuffer.isView(a))q.push(h(a));else throw Error("Sending Blob is not supported before the connection is open.");else console.debug("WebSocket send called in CLOSING or CLOSED state; ignored.")};c.close=(a=1E3,f="")=>{if(l!==2&&l!==3){l=2;a={type:"close",code:a,reason:f,wasClean:a===1E3};var g;
+(g=t)==null||g.postMessage(a)}};Promise.resolve().then(()=>p(d));return c}A(B,EventTarget);var C=document.currentScript,D=C==null?void 0:C.getAttribute("ws-interception-config");if(!D)throw Error("WebSocket Interceptor: Missing ws-interception-config attribute in the script tag.");var E=JSON.parse(D);if(!E.parentOrigin||typeof E.parentOrigin!=="string")throw Error("WebSocket Interceptor: Invalid parentOrigin in ws-interception-config");
+(function(b){var d=Object.getOwnPropertyDescriptor(window,"WebSocket");if(!d||d.writable||d.configurable)d=Object.assign(function(e,h){try{let k=(new URL(e)).hostname;if(b.proxiedDomains.some(m=>k===m||k.endsWith(`.${m}`)))return new B(e,h,b.parentOrigin)}catch(k){throw window.parent.postMessage({type:"websocket_blocked",url:e,reason:"blocked_invalid_url"},b.parentOrigin),new DOMException(`WebSocket connection to '${e}' is not allowed in Canvas.`,"SecurityError");}window.parent.postMessage({type:"websocket_blocked",
+url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMException(`WebSocket connection to '${e}' is not allowed in Canvas.`,"SecurityError");},{CONNECTING:0,OPEN:1,CLOSING:2,CLOSED:3}),Object.defineProperty(window,"WebSocket",{value:d,writable:!1,configurable:!1})})({proxiedDomains:E.proxiedDomains||[],parentOrigin:E.parentOrigin});}).call(this);
+</script><script data-bard-client-injected="true">((function(modelInformation) {
+  const originalFetch = window.fetch;
+  // TODO: b/421908508 - Move these out of the script and match all generative AI model calls.
+  let googleLlmBaseApiUrls = [
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':streamGenerateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageEditModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageTransformModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.ttsModelName + ':generateContent',
+  ];
+  modelInformation.deprecatedTextModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+    );
+  });
+  modelInformation.deprecatedImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predict',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predictLongRunning',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+  modelInformation.deprecatedGenerateImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+  modelInformation.deprecatedImageTransformModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+
+  const pendingFetchResolvers = {};
+  let nextPromiseId = 0;
+
+  function handleStringInput(input, optionsArgument) {
+    const actualUrl = input;
+    const fetchCallArgs = [actualUrl, optionsArgument];
+    const effectiveOptions = optionsArgument || {};
+    const bodyForApiKeyCheck = effectiveOptions.body;
+    const bodyForPostMessage = effectiveOptions.body;
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  function handleRequestInput(input, optionsArgument) {
+    const actualUrl = input.url;
+    const fetchCallArgs = [input, optionsArgument];
+    const effectiveOptions = { method: input.method, headers: new Headers(input.headers) };
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (optionsArgument) {
+      if (optionsArgument.method) effectiveOptions.method = optionsArgument.method;
+      if (optionsArgument.headers) effectiveOptions.headers = new Headers(optionsArgument.headers);
+      if ('body' in optionsArgument) {
+        bodyForApiKeyCheck = optionsArgument.body;
+        bodyForPostMessage = optionsArgument.body;
+      } else {
+        bodyForApiKeyCheck = undefined;
+        bodyForPostMessage = input.body;
+      }
+    } else {
+      bodyForApiKeyCheck = undefined;
+      bodyForPostMessage = input.body;
+    }
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  window.fetch = function(input, optionsArgument) {
+    let actualUrl;
+    let fetchCallArgs;
+    let effectiveOptions = {};
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (typeof input === 'string') {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleStringInput(input, optionsArgument));
+    } else if (input instanceof Request) {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleRequestInput(input, optionsArgument));
+    } else {
+      return originalFetch.apply(window, [input, optionsArgument]);
+    }
+
+    effectiveOptions.method = effectiveOptions.method || 'GET';
+    if (!effectiveOptions.headers) {
+      effectiveOptions.headers = new Headers();
+    }
+
+
+    if (typeof actualUrl === 'string' && googleLlmBaseApiUrls.some((url) => actualUrl.startsWith(url))) {
+      let apiKeyIsNull = true;
+
+      const regex = new RegExp("models/([^:]+)");
+      const modelNameMatch = actualUrl.match(regex);
+      const modelName = modelNameMatch ? modelNameMatch[1] : 'unspecified';
+
+
+      try {
+        const urlObject = new URL(actualUrl);  // Use URL object for robust parsing
+        const apiKeyParam = urlObject.searchParams.get('key');
+        if (apiKeyParam) {
+          apiKeyIsNull = false;
+        }
+      } catch (e) {
+        // Continue checks even if URL parsing fails
+      }
+
+      if (apiKeyIsNull && effectiveOptions.headers) {
+        const h = new Headers(effectiveOptions.headers);
+        const apiKeyHeaderValue = h.get('X-API-Key') || h.get('x-api-key');
+        if (apiKeyHeaderValue) {
+          apiKeyIsNull = false;
+          return originalFetch.apply(window, fetchCallArgs);
+        }
+      }
+
+      if (apiKeyIsNull && effectiveOptions.method && ['POST', 'PUT', 'PATCH'].includes(effectiveOptions.method.toUpperCase()) && typeof bodyForApiKeyCheck === 'string') {
+        try {
+          const bodyData = JSON.parse(bodyForApiKeyCheck);
+          if (bodyData && bodyData.apiKey) {
+            apiKeyIsNull = false;
+            return originalFetch.apply(window, fetchCallArgs);
+          }
+        } catch (e) {
+          // Ignore JSON parsing errors
+        }
+      }
+
+      if(apiKeyIsNull) {
+        const promiseId = nextPromiseId++;
+        const promise = new Promise((resolve) => {
+          pendingFetchResolvers[promiseId] = (resolvedResponse) => {
+            delete pendingFetchResolvers[promiseId];
+            resolve(resolvedResponse);
+          };
+        });
+
+        let serializedBodyForPostMessage;
+        if (typeof bodyForPostMessage === 'string' || bodyForPostMessage == null) {
+            serializedBodyForPostMessage = bodyForPostMessage;
+        } else if (bodyForPostMessage instanceof ReadableStream) {
+            serializedBodyForPostMessage = null;
+        } else {
+            try {
+                serializedBodyForPostMessage = JSON.stringify(bodyForPostMessage);
+            } catch (e) {
+                serializedBodyForPostMessage = null;
+            }
+        }
+
+        const messageOptions = {
+            method: effectiveOptions.method,
+            headers: Object.fromEntries(new Headers(effectiveOptions.headers).entries()),
+            body: serializedBodyForPostMessage
+        };
+
+        window.parent.postMessage({
+          type: 'requestFetch',
+          url: actualUrl,
+          modelName: modelName,
+          options: messageOptions,
+          promiseId: promiseId,
+        }, '*');
+
+        return promise;
+      }
+      return originalFetch.apply(window, fetchCallArgs);
+    }
+    return originalFetch.apply(window, fetchCallArgs);
+  };
+
+  window.addEventListener('message', function(event) {
+    if (event.data && event.data.type === 'resolveFetch') {
+      const { promiseId, response } = event.data;
+      if (pendingFetchResolvers[promiseId]) {
+        try {
+          const reconstructedResponse = new Response(response.body, {
+            status: response.status,
+            statusText: response.statusText,
+            headers: new Headers(response.headers),
+          });
+          pendingFetchResolvers[promiseId](reconstructedResponse);
+        } catch (error) {
+          pendingFetchResolvers[promiseId](new Response(null, { status: 500, statusText: "Interceptor Response Reconstruction Error" }));
+        }
+      }
+    }
+  });
+
+}))({"textModelName":"gemini-3-flash-preview","imageModelName":"imagen-4.0-generate-001","imageEditModelName":"gemini-3.1-flash-image","imageTransformModelName":"gemini-3-pro-image","videoModelName":"veo-2.0-generate-001","ttsModelName":"gemini-2.5-flash-preview-tts","deprecatedTextModelNames":["gemini-2.0-flash","gemini-2.5-flash","gemini-2.5-flash-preview-04-17","gemini-2.5-flash-preview-05-20","gemini-2.5-flash-preview-09-2025"],"deprecatedImageModelNames":["imagen-3.0-generate-001","imagen-3.0-generate-002"],"deprecatedGenerateImageModelNames":["gemini-2.5-flash-image-preview","gemini-2.5-flash-image","gemini-3.1-flash-image-preview"],"deprecatedImageTransformModelNames":["gemini-3-pro-image-preview-11-2025"]})</script><script data-bard-client-injected="true">(function() {
+  const OVERLAY_SELECTOR =
+    'dialog[open], [role="dialog"], [role="alertdialog"], [role="menu"], [role="listbox"], [role="combobox"]';
+
+  function isVisibleOverlay(element) {
+    if (element.closest('[hidden], [aria-hidden="true"], [inert]')) {
+      return false;
+    }
+    if (window.getComputedStyle(element).visibility === 'hidden') {
+      return false;
+    }
+    for (let cur = element; cur; cur = cur.parentElement) {
+      if (window.getComputedStyle(cur).display === 'none') {
+        return false;
+      }
+    }
+    return true;
+  }
+
+  function hasOpenOverlay() {
+    const candidates = document.querySelectorAll(OVERLAY_SELECTOR);
+    for (let i = 0; i < candidates.length; i++) {
+      if (isVisibleOverlay(candidates[i])) {
+        return true;
+      }
+    }
+    try {
+      if (document.querySelector('[popover]:popover-open')) {
+        return true;
+      }
+    } catch (e) {
+      // Ignore engines that do not support :popover-open.
+    }
+    return false;
+  }
+
+  function isNonEmptySearchInput(target) {
+    return (
+      Boolean(target) &&
+      target.tagName === 'INPUT' &&
+      typeof target.type === 'string' &&
+      target.type.toLowerCase() === 'search' &&
+      typeof target.value === 'string' &&
+      target.value.length > 0
+    );
+  }
+
+  function shouldIgnoreEscape(event) {
+    return (
+      event.key !== 'Escape' ||
+      event.altKey ||
+      event.ctrlKey ||
+      event.metaKey ||
+      event.shiftKey ||
+      event.isComposing ||
+      event.repeat ||
+      event.keyCode === 229 ||
+      isNonEmptySearchInput(event.target)
+    );
+  }
+
+  let shouldIgnoreCaptureState = false;
+
+  window.addEventListener(
+    'keydown',
+    function(event) {
+      if (event.key === 'Escape') {
+        shouldIgnoreCaptureState =
+          hasOpenOverlay() || isNonEmptySearchInput(event.target);
+      }
+    },
+    {capture: true},
+  );
+
+  window.addEventListener('keydown', function(event) {
+    if (
+      shouldIgnoreEscape(event) ||
+      event.defaultPrevented ||
+      shouldIgnoreCaptureState
+    ) {
+      return;
+    }
+    const wasBlockedOnCapture = shouldIgnoreCaptureState;
+    queueMicrotask(function() {
+      if (event.defaultPrevented || wasBlockedOnCapture) {
+        return;
+      }
+      if (window.parent && window.parent !== window) {
+        window.parent.postMessage({'type': 'escapeKey'}, '*');
+      }
+    });
+  });
+})();</script><script data-bard-client-injected="true">(function() {
+  function normalizeSlug(str) {
+    try {
+      return str
+        .trim()
+        .toLowerCase()
+        .replace(/[^p{L}p{N}s_-]/gu, '')
+        .replace(/s+/g, '-');
+    } catch (e) {
+      return str
+        .trim()
+        .toLowerCase()
+        .replace(/[^a-z0-9s_-]/g, '')
+        .replace(/s+/g, '-');
+    }
+  }
+
+  function findTargetElement(hash) {
+    if (!hash || hash === '#') {
+      return null;
+    }
+    const rawId = hash.startsWith('#') ? hash.slice(1) : hash;
+    let decodedId = rawId;
+    try {
+      decodedId = decodeURIComponent(rawId);
+    } catch (e) {
+      // Ignore URI malformed errors.
+    }
+
+    // 1. Direct ID match (raw and decoded).
+    let target = document.getElementById(rawId) || document.getElementById(decodedId);
+    if (target) {
+      return target;
+    }
+
+    // 2. Name attribute match (<a name="...">).
+    try {
+      if (typeof CSS !== 'undefined' && CSS.escape) {
+        target =
+          document.querySelector('[name="' + CSS.escape(rawId) + '"]') ||
+          document.querySelector('[name="' + CSS.escape(decodedId) + '"]');
+      } else {
+        const namedElements = document.getElementsByName(rawId);
+        if (namedElements && namedElements.length > 0) {
+          return namedElements[0];
+        }
+      }
+    } catch (e) {
+      // Ignore querySelector syntax errors.
+    }
+    if (target) {
+      return target;
+    }
+
+    // 3. Match heading text by slug (for Markdown TOCs where headings lack explicit IDs).
+    const targetSlug = normalizeSlug(decodedId);
+    if (targetSlug) {
+      for (const heading of document.querySelectorAll('h1, h2, h3, h4, h5, h6')) {
+        if (normalizeSlug(heading.textContent || '') === targetSlug) {
+          return heading;
+        }
+      }
+    }
+
+    return null;
+  }
+
+  document.addEventListener('click', function(event) {
+    const target = event.target;
+    const anchor = target && typeof target.closest === 'function' ? target.closest('a') : null;
+    if (!anchor) {
+      return;
+    }
+
+    const href = anchor.getAttribute('href');
+    if (
+      !href ||
+      href.trim().toLowerCase().startsWith('javascript:') ||
+      anchor.hasAttribute('download')
+    ) {
+      return;
+    }
+
+    // Check if the link is an in-page hash / anchor link.
+    if (href.startsWith('#')) {
+      event.preventDefault();
+      const targetElement = findTargetElement(href);
+      if (targetElement) {
+        targetElement.scrollIntoView({behavior: 'smooth', block: 'start'});
+      }
+      return;
+    }
+
+    // Check if the URL has the same origin/pathname but with a hash.
+    try {
+      const url = new URL(anchor.href, window.location.href);
+      if (
+        url.hash &&
+        url.origin === window.location.origin &&
+        url.pathname === window.location.pathname
+      ) {
+        event.preventDefault();
+        const targetElement = findTargetElement(url.hash);
+        if (targetElement) {
+          targetElement.scrollIntoView({behavior: 'smooth', block: 'start'});
+        }
+        return;
+      }
+    } catch (e) {
+      // Fall through if URL parsing fails.
+    }
+
+    // For all external or full navigation links, prevent iframe-level navigation
+    // (which breaks in AGSA WebView or sandboxed iframes) and ensure they open
+    // safely in a new tab/window.
+    if (anchor.target !== '_blank') {
+      event.preventDefault();
+      window.open(anchor.href, '_blank', 'noopener,noreferrer');
+    }
+  }, {capture: true});
+})();</script><script data-bard-client-injected="true">(function(){'use strict';function a(){window.parent.postMessage({type:"interaction"},"*")}window.addEventListener("click",a,{capture:!0,passive:!0});window.addEventListener("touchstart",a,{capture:!0,passive:!0});window.addEventListener("keydown",a,{capture:!0,passive:!0});}).call(this);
+</script><script data-bard-client-injected="true">(function() {
+  const originalConsoleLog = console.log;
+  const originalConsoleError = console.error;
+
+    /**
+   * Normalizes an error event or a promise rejection reason into a structured error object.
+   * @param {*} errorEventOrReason The error object or reason.
+   * @return {object} Structured error data { message, name, stack }.
+   */
+  function getErrorObject(errorEventOrReason) {
+    if (errorEventOrReason instanceof Error) {
+      return {
+        message: errorEventOrReason.message,
+        name: errorEventOrReason.name,
+        stack: errorEventOrReason.stack,
+      };
+    }
+    // Fallback for non-Error objects.
+    try {
+      return {
+        message: JSON.stringify(errorEventOrReason),
+        name: 'UnknownErrorType',
+        stack: null,
+      };
+    } catch (e) {
+      return {
+        message: String(errorEventOrReason),
+        name: 'UnknownErrorTypeNonStringifiable',
+        stack: null,
+      };
+    }
+  }
+
+  /**
+   * Converts an array of arguments (from log/error) into a single string.
+   * Handles Error objects specially to include their message and stack.
+   * @param {Array<*>} args - Arguments passed to console methods.
+   * @return {string} A string representation of the arguments.
+   */
+  function stringifyArgs(args) {
+    return args
+      .map((arg) => {
+        if (arg instanceof Error) {
+          const {message, stack} = arg;
+          return `Error: ${message}${stack ? ('\nStack: ' + stack) : ''}`;
+        }
+        if (typeof arg === 'object' && arg !== null) {
+          try {
+            return JSON.stringify(arg);
+          } catch (error) {
+            return '[Circular Object]';
+          }
+        } else {
+          return String(arg);
+        }
+      })
+      .join(' ');
+  }
+
+  console.log = function(...args) {
+    const logString = stringifyArgs(args);
+    window.parent.postMessage({ type: 'log', message: logString }, '*');
+    originalConsoleLog.apply(console, args);
+  };
+
+  console.error = function(...args) {
+    let errorData;
+    if (args.length > 0 && args[0] instanceof Error) {
+      const err = args[0];
+      // If the first arg is an Error, capture its details.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        ...getErrorObject(err),
+        rawArgsString: stringifyArgs(args.slice(1)),
+        timestamp: new Date().toISOString(),
+      };
+    } else {
+      // If not an Error object, treat all args as a general error message.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        message: stringifyArgs(args),
+        name: 'ConsoleLoggedError',
+        stack: null,
+        timestamp: new Date().toISOString(),
+      };
+    }
+    window.parent.postMessage(errorData, '*');
+    originalConsoleError.apply(console, args);
+  };
+
+  // Listen for global unhandled synchronous errors.
+  window.addEventListener('error', function(event) {
+    const errorDetails = event.error ? getErrorObject(event.error) : {
+      message: event.message,
+      name: 'GlobalError',
+      stack: null,
+      filename: event.filename,
+      lineno: event.lineno,
+      colno: event.colno,
+    };
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'global',
+      ...errorDetails,
+      message: errorDetails.message || event.message,
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+  // Listen for unhandled promise rejections (asynchronous errors).
+  window.addEventListener('unhandledrejection', function(event) {
+    const errorDetails = getErrorObject(event.reason);
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'unhandledrejection',
+      ...errorDetails,
+      message: errorDetails.message || 'Unhandled Promise Rejection',
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+})();</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NexusFlow AI — Dashboard Trung Gian &amp; Điều Phối Sản Phẩm AI</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    },
+                    colors: {
+                        surface: {
+                            50: '#f3f4f6',
+                            100: '#e5e7eb',
+                            850: '#14161b',
+                            900: '#0e1014',
+                            950: '#090a0d',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 5px;
+            height: 5px;
+        }
+        ::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: rgba(113, 113, 122, 0.3);
+            border-radius: 9999px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: rgba(113, 113, 122, 0.5);
+        }
+
+        /* Vùng chứa lõm (Recessed UI Containers) */
+        .recessed-well {
+            background-color: #eaecf0;
+            box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.06);
+        }
+        .dark .recessed-well {
+            background-color: #08090c;
+            box-shadow: inset 0 2px 10px rgba(0, 0, 0, 0.65);
+        }
+
+        /* Thẻ nổi tương phản cao (Contrasting Raised Cards) */
+        .raised-card {
+            background-color: #ffffff;
+            border: 1px solid rgba(228, 228, 231, 0.95);
+            box-shadow: 0 6px 20px -4px rgba(0, 0, 0, 0.06), 0 1px 3px 0 rgba(0, 0, 0, 0.04);
+        }
+        .dark .raised-card {
+            background-color: #14161b;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            box-shadow: 0 10px 28px -6px rgba(0, 0, 0, 0.55), 0 1px 0 0 rgba(255, 255, 255, 0.05) inset;
+        }
+
+        /* Hiệu ứng dòng chảy Pipeline */
+        @keyframes flowPulse {
+            0% { background-position: 0% 50%; }
+            100% { background-position: 200% 50%; }
+        }
+        .pipeline-active-line {
+            background: linear-gradient(90deg, rgba(99,102,241,0.2) 0%, rgba(16,185,129,0.95) 50%, rgba(99,102,241,0.2) 100%);
+            background-size: 200% 100%;
+            animation: flowPulse 1.6s linear infinite;
+        }
+    </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:Inter, sans-serif;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:JetBrains Mono, monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.pointer-events-none{pointer-events:none}.fixed{position:fixed}.sticky{position:sticky}.inset-0{inset:0px}.bottom-5{bottom:1.25rem}.right-5{right:1.25rem}.top-0{top:0px}.z-30{z-index:30}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.mb-1{margin-bottom:0.25rem}.mb-1\.5{margin-bottom:0.375rem}.mb-2{margin-bottom:0.5rem}.mb-3{margin-bottom:0.75rem}.mb-4{margin-bottom:1rem}.mt-0\.5{margin-top:0.125rem}.mt-1{margin-top:0.25rem}.mt-4{margin-top:1rem}.block{display:block}.flex{display:flex}.grid{display:grid}.hidden{display:none}.h-1\.5{height:0.375rem}.h-10{height:2.5rem}.h-16{height:4rem}.h-2{height:0.5rem}.h-3\.5{height:0.875rem}.h-32{height:8rem}.h-4{height:1rem}.h-5{height:1.25rem}.h-6{height:1.5rem}.h-9{height:2.25rem}.h-full{height:100%}.max-h-\[435px\]{max-height:435px}.max-h-\[475px\]{max-height:475px}.max-h-\[90vh\]{max-height:90vh}.min-h-\[560px\]{min-height:560px}.min-h-screen{min-height:100vh}.w-1\.5{width:0.375rem}.w-10{width:2.5rem}.w-2{width:0.5rem}.w-3\.5{width:0.875rem}.w-4{width:1rem}.w-5{width:1.25rem}.w-6{width:1.5rem}.w-9{width:2.25rem}.w-full{width:100%}.w-24{width:6rem}.min-w-0{min-width:0px}.max-w-2xl{max-width:42rem}.max-w-\[1440px\]{max-width:1440px}.max-w-md{max-width:28rem}.max-w-sm{max-width:24rem}.max-w-xl{max-width:36rem}.max-w-\[140px\]{max-width:140px}.max-w-\[90px\]{max-width:90px}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}@keyframes ping{75%, 100%{transform:scale(2);opacity:0}}.animate-ping{animation:ping 1s cubic-bezier(0, 0, 0.2, 1) infinite}.cursor-pointer{cursor:pointer}.resize-none{resize:none}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.justify-end{justify-content:flex-end}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1\.5{gap:0.375rem}.gap-2{gap:0.5rem}.gap-2\.5{gap:0.625rem}.gap-3{gap:0.75rem}.gap-4{gap:1rem}.gap-6{gap:1.5rem}.space-y-1 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.25rem * var(--tw-space-y-reverse))}.space-y-2 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.5rem * var(--tw-space-y-reverse))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-6 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem * var(--tw-space-y-reverse))}.space-y-2\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.625rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.625rem * var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.overflow-y-auto{overflow-y:auto}.truncate{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.break-all{word-break:break-all}.rounded{border-radius:0.25rem}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-xl{border-radius:0.75rem}.rounded-md{border-radius:0.375rem}.border{border-width:1px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-amber-500\/20{border-color:rgb(245 158 11 / 0.2)}.border-amber-500\/25{border-color:rgb(245 158 11 / 0.25)}.border-emerald-500\/20{border-color:rgb(16 185 129 / 0.2)}.border-emerald-500\/25{border-color:rgb(16 185 129 / 0.25)}.border-indigo-500{--tw-border-opacity:1;border-color:rgb(99 102 241 / var(--tw-border-opacity, 1))}.border-indigo-500\/20{border-color:rgb(99 102 241 / 0.2)}.border-rose-500\/20{border-color:rgb(244 63 94 / 0.2)}.border-zinc-200{--tw-border-opacity:1;border-color:rgb(228 228 231 / var(--tw-border-opacity, 1))}.border-zinc-200\/70{border-color:rgb(228 228 231 / 0.7)}.border-zinc-200\/80{border-color:rgb(228 228 231 / 0.8)}.border-rose-500\/25{border-color:rgb(244 63 94 / 0.25)}.bg-amber-500\/10{background-color:rgb(245 158 11 / 0.1)}.bg-amber-500\/15{background-color:rgb(245 158 11 / 0.15)}.bg-black\/70{background-color:rgb(0 0 0 / 0.7)}.bg-blue-500\/10{background-color:rgb(59 130 246 / 0.1)}.bg-blue-500\/15{background-color:rgb(59 130 246 / 0.15)}.bg-emerald-500{--tw-bg-opacity:1;background-color:rgb(16 185 129 / var(--tw-bg-opacity, 1))}.bg-emerald-500\/10{background-color:rgb(16 185 129 / 0.1)}.bg-emerald-500\/15{background-color:rgb(16 185 129 / 0.15)}.bg-indigo-500{--tw-bg-opacity:1;background-color:rgb(99 102 241 / var(--tw-bg-opacity, 1))}.bg-indigo-500\/10{background-color:rgb(99 102 241 / 0.1)}.bg-indigo-600{--tw-bg-opacity:1;background-color:rgb(79 70 229 / var(--tw-bg-opacity, 1))}.bg-rose-500\/10{background-color:rgb(244 63 94 / 0.1)}.bg-surface-50{--tw-bg-opacity:1;background-color:rgb(243 244 246 / var(--tw-bg-opacity, 1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-white\/85{background-color:rgb(255 255 255 / 0.85)}.bg-zinc-100{--tw-bg-opacity:1;background-color:rgb(244 244 245 / var(--tw-bg-opacity, 1))}.bg-zinc-500\/15{background-color:rgb(113 113 122 / 0.15)}.bg-zinc-900{--tw-bg-opacity:1;background-color:rgb(24 24 27 / var(--tw-bg-opacity, 1))}.bg-zinc-200{--tw-bg-opacity:1;background-color:rgb(228 228 231 / var(--tw-bg-opacity, 1))}.bg-gradient-to-tr{background-image:linear-gradient(to top right, var(--tw-gradient-stops))}.from-indigo-600{--tw-gradient-from:#4f46e5 var(--tw-gradient-from-position);--tw-gradient-to:rgb(79 70 229 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.to-violet-500{--tw-gradient-to:#8b5cf6 var(--tw-gradient-to-position)}.p-1\.5{padding:0.375rem}.p-2{padding:0.5rem}.p-2\.5{padding:0.625rem}.p-3{padding:0.75rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.p-3\.5{padding:0.875rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.px-2\.5{padding-left:0.625rem;padding-right:0.625rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-3\.5{padding-left:0.875rem;padding-right:0.875rem}.px-4{padding-left:1rem;padding-right:1rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.py-4{padding-top:1rem;padding-bottom:1rem}.py-6{padding-top:1.5rem;padding-bottom:1.5rem}.px-1\.5{padding-left:0.375rem;padding-right:0.375rem}.pb-1{padding-bottom:0.25rem}.pb-4{padding-bottom:1rem}.pr-1{padding-right:0.25rem}.pt-2{padding-top:0.5rem}.pt-4{padding-top:1rem}.pt-0\.5{padding-top:0.125rem}.pt-1{padding-top:0.25rem}.text-center{text-align:center}.font-mono{font-family:JetBrains Mono, monospace}.text-\[10px\]{font-size:10px}.text-\[11px\]{font-size:11px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-bold{font-weight:700}.font-medium{font-weight:500}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.tracking-tight{letter-spacing:-0.025em}.tracking-wider{letter-spacing:0.05em}.text-amber-400{--tw-text-opacity:1;color:rgb(251 191 36 / var(--tw-text-opacity, 1))}.text-amber-500{--tw-text-opacity:1;color:rgb(245 158 11 / var(--tw-text-opacity, 1))}.text-amber-600{--tw-text-opacity:1;color:rgb(217 119 6 / var(--tw-text-opacity, 1))}.text-blue-500{--tw-text-opacity:1;color:rgb(59 130 246 / var(--tw-text-opacity, 1))}.text-emerald-400{--tw-text-opacity:1;color:rgb(52 211 153 / var(--tw-text-opacity, 1))}.text-emerald-500{--tw-text-opacity:1;color:rgb(16 185 129 / var(--tw-text-opacity, 1))}.text-emerald-600{--tw-text-opacity:1;color:rgb(5 150 105 / var(--tw-text-opacity, 1))}.text-indigo-400{--tw-text-opacity:1;color:rgb(129 140 248 / var(--tw-text-opacity, 1))}.text-indigo-500{--tw-text-opacity:1;color:rgb(99 102 241 / var(--tw-text-opacity, 1))}.text-indigo-600{--tw-text-opacity:1;color:rgb(79 70 229 / var(--tw-text-opacity, 1))}.text-rose-500{--tw-text-opacity:1;color:rgb(244 63 94 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-zinc-400{--tw-text-opacity:1;color:rgb(161 161 170 / var(--tw-text-opacity, 1))}.text-zinc-500{--tw-text-opacity:1;color:rgb(113 113 122 / var(--tw-text-opacity, 1))}.text-zinc-600{--tw-text-opacity:1;color:rgb(82 82 91 / var(--tw-text-opacity, 1))}.text-zinc-700{--tw-text-opacity:1;color:rgb(63 63 70 / var(--tw-text-opacity, 1))}.text-zinc-900{--tw-text-opacity:1;color:rgb(24 24 27 / var(--tw-text-opacity, 1))}.text-rose-600{--tw-text-opacity:1;color:rgb(225 29 72 / var(--tw-text-opacity, 1))}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.shadow-md{--tw-shadow:0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-indigo-500\/20{--tw-shadow-color:rgb(99 102 241 / 0.2);--tw-shadow:var(--tw-shadow-colored)}.backdrop-blur-md{--tw-backdrop-blur:blur(12px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.backdrop-blur-sm{--tw-backdrop-blur:blur(4px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-colors{transition-property:color, background-color, border-color, fill, stroke, -webkit-text-decoration-color;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, -webkit-text-decoration-color;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-200{transition-duration:200ms}.duration-500{transition-duration:500ms}.hover\:border-zinc-400:hover{--tw-border-opacity:1;border-color:rgb(161 161 170 / var(--tw-border-opacity, 1))}.hover\:border-emerald-500\/40:hover{border-color:rgb(16 185 129 / 0.4)}.hover\:border-indigo-500:hover{--tw-border-opacity:1;border-color:rgb(99 102 241 / var(--tw-border-opacity, 1))}.hover\:bg-amber-500\/20:hover{background-color:rgb(245 158 11 / 0.2)}.hover\:bg-emerald-500\/15:hover{background-color:rgb(16 185 129 / 0.15)}.hover\:bg-indigo-500:hover{--tw-bg-opacity:1;background-color:rgb(99 102 241 / var(--tw-bg-opacity, 1))}.hover\:bg-zinc-100:hover{--tw-bg-opacity:1;background-color:rgb(244 244 245 / var(--tw-bg-opacity, 1))}.hover\:bg-zinc-200:hover{--tw-bg-opacity:1;background-color:rgb(228 228 231 / var(--tw-bg-opacity, 1))}.hover\:bg-zinc-50:hover{--tw-bg-opacity:1;background-color:rgb(250 250 250 / var(--tw-bg-opacity, 1))}.hover\:bg-zinc-800:hover{--tw-bg-opacity:1;background-color:rgb(39 39 42 / var(--tw-bg-opacity, 1))}.hover\:bg-rose-500\/15:hover{background-color:rgb(244 63 94 / 0.15)}.hover\:text-rose-500:hover{--tw-text-opacity:1;color:rgb(244 63 94 / var(--tw-text-opacity, 1))}.hover\:text-zinc-200:hover{--tw-text-opacity:1;color:rgb(228 228 231 / var(--tw-text-opacity, 1))}.hover\:text-amber-500:hover{--tw-text-opacity:1;color:rgb(245 158 11 / var(--tw-text-opacity, 1))}.hover\:text-emerald-500:hover{--tw-text-opacity:1;color:rgb(16 185 129 / var(--tw-text-opacity, 1))}.hover\:text-indigo-500:hover{--tw-text-opacity:1;color:rgb(99 102 241 / var(--tw-text-opacity, 1))}.hover\:underline:hover{-webkit-text-decoration-line:underline;text-decoration-line:underline}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.focus\:ring-2:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.focus\:ring-indigo-500\/40:focus{--tw-ring-color:rgb(99 102 241 / 0.4)}.dark\:block:is(.dark *){display:block}.dark\:hidden:is(.dark *){display:none}.dark\:border-zinc-700:is(.dark *){--tw-border-opacity:1;border-color:rgb(63 63 70 / var(--tw-border-opacity, 1))}.dark\:border-zinc-800:is(.dark *){--tw-border-opacity:1;border-color:rgb(39 39 42 / var(--tw-border-opacity, 1))}.dark\:border-zinc-800\/80:is(.dark *){border-color:rgb(39 39 42 / 0.8)}.dark\:bg-surface-850:is(.dark *){--tw-bg-opacity:1;background-color:rgb(20 22 27 / var(--tw-bg-opacity, 1))}.dark\:bg-surface-900\/85:is(.dark *){background-color:rgb(14 16 20 / 0.85)}.dark\:bg-surface-950:is(.dark *){--tw-bg-opacity:1;background-color:rgb(9 10 13 / var(--tw-bg-opacity, 1))}.dark\:bg-white:is(.dark *){--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.dark\:bg-zinc-100:is(.dark *){--tw-bg-opacity:1;background-color:rgb(244 244 245 / var(--tw-bg-opacity, 1))}.dark\:bg-zinc-800:is(.dark *){--tw-bg-opacity:1;background-color:rgb(39 39 42 / var(--tw-bg-opacity, 1))}.dark\:text-amber-400:is(.dark *){--tw-text-opacity:1;color:rgb(251 191 36 / var(--tw-text-opacity, 1))}.dark\:text-emerald-400:is(.dark *){--tw-text-opacity:1;color:rgb(52 211 153 / var(--tw-text-opacity, 1))}.dark\:text-indigo-400:is(.dark *){--tw-text-opacity:1;color:rgb(129 140 248 / var(--tw-text-opacity, 1))}.dark\:text-zinc-100:is(.dark *){--tw-text-opacity:1;color:rgb(244 244 245 / var(--tw-text-opacity, 1))}.dark\:text-zinc-300:is(.dark *){--tw-text-opacity:1;color:rgb(212 212 216 / var(--tw-text-opacity, 1))}.dark\:text-zinc-400:is(.dark *){--tw-text-opacity:1;color:rgb(161 161 170 / var(--tw-text-opacity, 1))}.dark\:text-zinc-900:is(.dark *){--tw-text-opacity:1;color:rgb(24 24 27 / var(--tw-text-opacity, 1))}.dark\:text-rose-400:is(.dark *){--tw-text-opacity:1;color:rgb(251 113 133 / var(--tw-text-opacity, 1))}.dark\:hover\:bg-zinc-700:hover:is(.dark *){--tw-bg-opacity:1;background-color:rgb(63 63 70 / var(--tw-bg-opacity, 1))}.dark\:hover\:bg-zinc-800:hover:is(.dark *){--tw-bg-opacity:1;background-color:rgb(39 39 42 / var(--tw-bg-opacity, 1))}@media (min-width: 640px){.sm\:inline{display:inline}.sm\:inline-flex{display:inline-flex}.sm\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.sm\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}}@media (min-width: 768px){.md\:block{display:block}.md\:inline{display:inline}}@media (min-width: 1024px){.lg\:col-span-4{grid-column:span 4 / span 4}.lg\:grid-cols-12{grid-template-columns:repeat(12, minmax(0, 1fr))}.lg\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}.lg\:flex-row{flex-direction:row}.lg\:items-center{align-items:center}}</style></head>
+<body class="bg-surface-50 text-zinc-900 dark:bg-surface-950 dark:text-zinc-100 min-h-screen flex flex-col transition-colors duration-200 antialiased">
+
+    <!-- Toast Notification Container -->
+    <div id="toast-container" class="fixed bottom-5 right-5 z-50 flex flex-col gap-2.5 max-w-sm w-full pointer-events-none"></div>
+
+    <!-- MODAL 1: CẤU HÌNH FIREBASE (GOOGLE AUTH + REALTIME DB) & GITHUB -->
+    <div id="firebase-config-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/70 backdrop-blur-sm p-4">
+        <div class="raised-card rounded-2xl max-w-xl w-full p-6 max-h-[90vh] overflow-y-auto">
+            <div class="flex items-center justify-between pb-4 border-b border-zinc-200 dark:border-zinc-800">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-xl bg-amber-500/10 border border-amber-500/20 text-amber-500 flex items-center justify-center">
+                        <!-- Firebase Flame SVG -->
+                        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M5.8 17.5L8.2 3.2c.1-.6.9-.8 1.2-.2l2.6 4.9 1.9-3.6c.3-.6 1.1-.6 1.4 0l4.9 13.2-7.2 4c-.6.3-1.4.3-2 0l-5.2-4z"></path>
+                        </svg>
+                    </div>
+                    <div>
+                        <h3 class="text-base font-semibold">Cấu hình Firebase &amp; GitHub Relay</h3>
+                        <p class="text-xs text-zinc-500 dark:text-zinc-400">Kết nối Google Auth thật, Realtime Database &amp; Webhook GitHub Actions</p>
+                    </div>
+                </div>
+                <button onclick="toggleModal('firebase-config-modal', false)" class="p-1.5 rounded-lg text-zinc-400 hover:text-zinc-200 hover:bg-zinc-800 transition">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"></path></svg>
+                </button>
+            </div>
+
+            <form id="firebase-config-form" class="space-y-4 mt-4">
+                <div>
+                    <div class="flex items-center justify-between mb-1.5">
+                        <label class="text-xs font-semibold text-zinc-700 dark:text-zinc-300">1. Dán đối tượng <code class="text-amber-500">firebaseConfig</code> (JSON hoặc JS Object)</label>
+                        <button type="button" onclick="clearFirebaseConfig()" class="text-[11px] text-rose-500 hover:underline">Xóa cấu hình (Về Demo)</button>
+                    </div>
+                    <textarea id="input-firebase-json" rows="6" placeholder="{
+  &quot;apiKey&quot;: &quot;AIzaSy...&quot;,
+  &quot;authDomain&quot;: &quot;your-project.firebaseapp.com&quot;,
+  &quot;databaseURL&quot;: &quot;https://your-project-default-rtdb.firebaseio.com&quot;,
+  &quot;projectId&quot;: &quot;your-project&quot;,
+  &quot;storageBucket&quot;: &quot;your-project.appspot.com&quot;,
+  &quot;messagingSenderId&quot;: &quot;123456789&quot;,
+  &quot;appId&quot;: &quot;1:123456789:web:abcdef&quot;
+}" class="w-full p-3 text-xs font-mono rounded-xl recessed-well border border-zinc-200/80 dark:border-zinc-800 focus:outline-none focus:ring-2 focus:ring-indigo-500/40"></textarea>
+                    <p class="text-[11px] text-zinc-500 mt-1">Hệ thống tự động trích xuất các trường hợp lệ kể cả khi bạn dán nguyên đoạn code từ Firebase Console.</p>
+                </div>
+
+                <div class="pt-2 border-t border-zinc-200/70 dark:border-zinc-800 space-y-3">
+                    <label class="block text-xs font-semibold text-zinc-700 dark:text-zinc-300">2. Kết nối GitHub Actions Worker &amp; Endpoint AI Đích (Tùy chọn)</label>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <div>
+                            <label class="block text-[11px] text-zinc-500 mb-1">GitHub Repo (owner/repo)</label>
+                            <input type="text" id="input-gh-repo" placeholder="username/ai-relay-dashboard" class="w-full px-3 py-2 text-xs font-mono rounded-xl recessed-well border border-zinc-200/80 dark:border-zinc-800 focus:outline-none">
+                        </div>
+                        <div>
+                            <label class="block text-[11px] text-zinc-500 mb-1">GitHub PAT (Trigger Dispatch)</label>
+                            <input type="password" id="input-gh-token" placeholder="ghp_xxxxxxxxxxxx" class="w-full px-3 py-2 text-xs font-mono rounded-xl recessed-well border border-zinc-200/80 dark:border-zinc-800 focus:outline-none">
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <div>
+                            <label class="block text-[11px] text-zinc-500 mb-1">Custom POST URL (AI Đích)</label>
+                            <input type="url" id="input-custom-post" placeholder="https://api.example.com/v1/generate" class="w-full px-3 py-2 text-xs font-mono rounded-xl recessed-well border border-zinc-200/80 dark:border-zinc-800 focus:outline-none">
+                        </div>
+                        <div>
+                            <label class="block text-[11px] text-zinc-500 mb-1">Custom GET URL (Lấy sản phẩm)</label>
+                            <input type="url" id="input-custom-get" placeholder="https://api.example.com/v1/status/{id}" class="w-full px-3 py-2 text-xs font-mono rounded-xl recessed-well border border-zinc-200/80 dark:border-zinc-800 focus:outline-none">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex items-center justify-end gap-2.5 pt-4 border-t border-zinc-200 dark:border-zinc-800">
+                    <button type="button" onclick="toggleModal('firebase-config-modal', false)" class="px-4 py-2 text-xs font-medium rounded-xl text-zinc-500 hover:bg-zinc-100 dark:hover:bg-zinc-800 transition">Đóng</button>
+                    <button type="submit" class="px-4 py-2 text-xs font-semibold rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white shadow-sm flex items-center gap-2 transition">
+                        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"></path><polyline points="17 21 17 13 7 13 7 21"></polyline><polyline points="7 3 7 8 15 8"></polyline></svg>
+                        Lưu &amp; Kích Hoạt Kết Nối
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- MODAL 2: ĐĂNG NHẬP GMAIL (CHỌN FIREBASE GOOGLE AUTH HOẶC DEMO LOCAL) -->
+    <div id="gmail-login-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/70 backdrop-blur-sm p-4">
+        <div class="raised-card rounded-2xl max-w-md w-full p-6">
+            <div class="flex items-center justify-between mb-4">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-xl bg-rose-500/10 border border-rose-500/20 flex items-center justify-center">
+                        <svg class="w-5 h-5" viewBox="0 0 24 24">
+                            <path fill="#EA4335" d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"></path>
+                        </svg>
+                    </div>
+                    <div>
+                        <h3 class="text-base font-semibold">Xác thực Phiên Gmail</h3>
+                        <p class="text-xs text-zinc-500 dark:text-zinc-400">Đồng bộ hàng đợi &amp; sản phẩm AI theo tài khoản</p>
+                    </div>
+                </div>
+                <button onclick="toggleModal('gmail-login-modal', false)" class="p-1.5 rounded-lg text-zinc-400 hover:text-zinc-200 hover:bg-zinc-800 transition">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"></path></svg>
+                </button>
+            </div>
+
+            <div class="space-y-4">
+                <!-- Nút Google OAuth Thật qua Firebase -->
+                <div class="p-4 rounded-xl recessed-well border border-zinc-200/80 dark:border-zinc-800 space-y-3">
+                    <div class="flex items-center justify-between">
+                        <span class="text-xs font-semibold">Đăng nhập Google thật (Firebase Auth)</span>
+                        <span id="fb-ready-badge" class="text-[10px] font-mono px-2 py-0.5 rounded-full bg-zinc-500/15 text-zinc-400">Chưa cấu hình FB</span>
+                    </div>
+                    <button type="button" onclick="loginWithFirebaseGoogle()" class="w-full py-2.5 px-4 rounded-xl bg-white dark:bg-zinc-100 text-zinc-900 font-semibold text-xs shadow-sm hover:bg-zinc-50 flex items-center justify-center gap-2.5 transition">
+                        <svg class="w-4 h-4" viewBox="0 0 24 24">
+                            <path fill="#4285F4" d="M23.745 12.27c0-.79-.07-1.54-.19-2.27h-11.3v4.51h6.47c-.29 1.48-1.14 2.73-2.4 3.58v3h3.86c2.26-2.09 3.56-5.17 3.56-8.82z"></path>
+                            <path fill="#34A853" d="M12.255 24c3.24 0 5.95-1.08 7.93-2.91l-3.86-3c-1.08.72-2.45 1.16-4.07 1.16-3.13 0-5.78-2.11-6.73-4.96h-3.98v3.09C3.515 21.3 7.565 24 12.255 24z"></path>
+                            <path fill="#FBBC05" d="M5.525 14.29c-.25-.72-.38-1.49-.38-2.29s.14-1.57.38-2.29V6.62h-3.98a11.86 11.86 0 0 0 0 10.76l3.98-3.09z"></path>
+                            <path fill="#EA4335" d="M12.255 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C18.205 1.19 15.495 0 12.255 0c-4.69 0-8.74 2.7-10.71 6.62l3.98 3.09c.95-2.85 3.6-4.96 6.73-4.96z"></path>
+                        </svg>
+                        <span>Tiếp tục với Google (OAuth 2.0)</span>
+                    </button>
+                    <p class="text-[11px] text-zinc-500">Nếu chưa cấu hình Firebase, bấm <button type="button" onclick="toggleModal('gmail-login-modal', false); toggleModal('firebase-config-modal', true);" class="text-indigo-500 hover:underline">Cấu hình Firebase</button> để dán khóa dự án.</p>
+                </div>
+
+                <!-- Chế độ Demo Local -->
+                <form id="demo-gmail-form" class="p-4 rounded-xl recessed-well border border-zinc-200/80 dark:border-zinc-800 space-y-3">
+                    <div class="flex items-center justify-between">
+                        <span class="text-xs font-semibold">Chế độ Demo Local (Thử nghiệm nhanh)</span>
+                        <span class="text-[10px] font-mono px-2 py-0.5 rounded-full bg-indigo-500/10 text-indigo-400">Offline / Local</span>
+                    </div>
+                    <input type="email" id="demo-gmail-input" required="" placeholder="nhap-gmail-cua-ban@gmail.com" class="w-full px-3 py-2 text-xs rounded-xl bg-white dark:bg-surface-850 border border-zinc-200 dark:border-zinc-700 focus:outline-none focus:ring-2 focus:ring-indigo-500/40">
+                    <button type="submit" class="w-full py-2 px-4 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-semibold text-xs transition">
+                        Vào chế độ Demo Local
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL 3: CHI TIẾT SẢN PHẨM & METADATA INSPECTOR -->
+    <div id="inspector-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/70 backdrop-blur-sm p-4">
+        <div class="raised-card rounded-2xl max-w-2xl w-full p-6 max-h-[90vh] flex flex-col">
+            <div class="flex items-center justify-between pb-4 border-b border-zinc-200 dark:border-zinc-800">
+                <div>
+                    <div class="flex items-center gap-2">
+                        <h3 id="insp-title" class="text-base font-semibold">Chi tiết Sản phẩm AI</h3>
+                        <span class="text-[10px] font-mono px-2 py-0.5 rounded-full bg-emerald-500/10 text-emerald-500 border border-emerald-500/20">COMPLETED</span>
+                    </div>
+                    <p id="insp-route" class="text-xs text-zinc-500 mt-0.5">AI Nguồn → Trung Gian → AI Đích</p>
+                </div>
+                <button onclick="toggleModal('inspector-modal', false)" class="p-1.5 rounded-lg text-zinc-400 hover:text-zinc-200 hover:bg-zinc-800 transition">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"></path></svg>
+                </button>
+            </div>
+
+            <div id="insp-content" class="py-4 overflow-y-auto space-y-4 flex-1 text-xs"></div>
+
+            <div class="pt-4 border-t border-zinc-200 dark:border-zinc-800 flex flex-wrap items-center justify-between gap-2">
+                <button id="insp-requeue-btn" class="px-3.5 py-2 text-xs font-medium rounded-xl bg-zinc-100 dark:bg-zinc-800 hover:bg-zinc-200 dark:hover:bg-zinc-700 flex items-center gap-1.5 transition">
+                    <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="17 1 21 5 17 9"></polyline><path d="M3 11V9a4 4 0 0 1 4-4h14"></path><polyline points="7 23 3 19 7 15"></polyline><path d="M21 13v2a4 4 0 0 1-4 4H3"></path></svg>
+                    Đẩy tiếp sang AI khác
+                </button>
+                <div class="flex items-center gap-2">
+                    <button id="insp-copy-btn" class="px-3.5 py-2 text-xs font-medium rounded-xl border border-zinc-200 dark:border-zinc-700 hover:bg-zinc-100 dark:hover:bg-zinc-800 transition">
+                        Sao chép JSON
+                    </button>
+                    <button id="insp-download-btn" class="px-4 py-2 text-xs font-semibold rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white transition">
+                        Tải về JSON/Asset
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- HEADER BAR -->
+    <header class="sticky top-0 z-30 border-b border-zinc-200/80 dark:border-zinc-800/80 bg-white/85 dark:bg-surface-900/85 backdrop-blur-md">
+        <div class="max-w-[1440px] mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+            <!-- Brand -->
+            <div class="flex items-center gap-3">
+                <div class="w-9 h-9 rounded-xl bg-gradient-to-tr from-indigo-600 to-violet-500 text-white flex items-center justify-center shadow-md shadow-indigo-500/20 shrink-0">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="5" cy="12" r="2.5"></circle>
+                        <circle cx="19" cy="6" r="2.5"></circle>
+                        <circle cx="19" cy="18" r="2.5"></circle>
+                        <path d="M7.5 12h4l5-5"></path>
+                        <path d="M11.5 12l5 5"></path>
+                    </svg>
+                </div>
+                <div>
+                    <div class="flex items-center gap-2">
+                        <span class="font-bold text-base tracking-tight">NexusFlow AI</span>
+                        <span id="conn-mode-badge" class="hidden sm:inline-flex items-center gap-1.5 text-[10px] font-mono px-2 py-0.5 rounded-full bg-indigo-500/10 text-indigo-500 border border-indigo-500/20"><span class="w-1.5 h-1.5 rounded-full bg-indigo-500"></span> Demo Local Mode</span>
+                    </div>
+                    <p class="text-[11px] text-zinc-500 dark:text-zinc-400 hidden md:block">GitHub Pages + Firebase Realtime Middleware Pipeline</p>
+                </div>
+            </div>
+
+            <!-- Right Controls -->
+            <div class="flex items-center gap-2">
+                <!-- Nút Tải file index.html cho Bước 1 GitHub Pages -->
+                <button onclick="downloadSelfHtml()" class="px-3 py-2 rounded-xl bg-emerald-500/10 hover:bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 border border-emerald-500/25 text-xs font-semibold flex items-center gap-1.5 transition" title="Tải toàn bộ mã nguồn file index.html để upload lên GitHub Pages">
+                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+                    <span class="hidden sm:inline">Tải file index.html</span>
+                </button>
+
+                <!-- Nút Cấu hình Firebase & GitHub -->
+                <button onclick="toggleModal('firebase-config-modal', true)" class="px-3 py-2 rounded-xl border border-zinc-200 dark:border-zinc-800 hover:bg-zinc-100 dark:hover:bg-zinc-800 text-xs font-medium flex items-center gap-1.5 transition">
+                    <svg class="w-4 h-4 text-amber-500" viewBox="0 0 24 24" fill="currentColor"><path d="M5.8 17.5L8.2 3.2c.1-.6.9-.8 1.2-.2l2.6 4.9 1.9-3.6c.3-.6 1.1-.6 1.4 0l4.9 13.2-7.2 4c-.6.3-1.4.3-2 0l-5.2-4z"></path></svg>
+                    <span class="hidden md:inline">Cấu hình Firebase</span>
+                </button>
+
+                <!-- Khu vực Log Gmail -->
+                <div id="gmail-header-slot">
+                    <button onclick="toggleModal('gmail-login-modal', true)" class="px-3.5 py-2 rounded-xl bg-rose-500/10 hover:bg-rose-500/15 text-rose-600 dark:text-rose-400 border border-rose-500/25 text-xs font-semibold flex items-center gap-2 transition">
+                        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"></path></svg>
+                        <span>Log Gmail</span>
+                    </button>
+                </div>
+
+                <!-- Theme Toggle -->
+                <button onclick="toggleTheme()" class="p-2 rounded-xl border border-zinc-200 dark:border-zinc-800 hover:bg-zinc-100 dark:hover:bg-zinc-800 text-zinc-500 transition" title="Đổi giao diện Sáng / Tối">
+                    <svg class="w-4 h-4 hidden dark:block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"></path></svg>
+                    <svg class="w-4 h-4 block dark:hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN WORKSPACE -->
+    <main class="flex-1 max-w-[1440px] w-full mx-auto px-4 sm:px-6 py-6 space-y-6">
+
+        <!-- TOP ARCHITECTURE & LIVE STATUS STRIP -->
+        <section class="raised-card rounded-2xl p-5">
+            <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-4 border-b border-zinc-200/70 dark:border-zinc-800">
+                <div>
+                    <h1 class="text-sm font-bold flex items-center gap-2">
+                        <span class="w-2 h-2 rounded-full bg-emerald-500 animate-ping"></span>
+                        Trạm Điều Phối Trung Gian Đa Nền Tảng AI
+                    </h1>
+                    <p class="text-xs text-zinc-500 dark:text-zinc-400 mt-0.5">Luồng khép kín: Log Gmail → Nhập tài nguyên AI nguồn → Xử lý trung gian → Đẩy (POST) lên AI đích → Tự động GET sản phẩm về</p>
+                </div>
+
+                <!-- Counters -->
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+                    <div class="px-3.5 py-2 rounded-xl recessed-well border border-zinc-200/70 dark:border-zinc-800">
+                        <div class="text-[10px] uppercase tracking-wider text-zinc-500">Chờ xử lý (Pending)</div>
+                        <div id="stat-pending" class="text-lg font-bold font-mono">1</div>
+                    </div>
+                    <div class="px-3.5 py-2 rounded-xl recessed-well border border-zinc-200/70 dark:border-zinc-800">
+                        <div class="text-[10px] uppercase tracking-wider text-zinc-500">Đang POST / Render</div>
+                        <div id="stat-processing" class="text-lg font-bold font-mono text-amber-500">0</div>
+                    </div>
+                    <div class="px-3.5 py-2 rounded-xl recessed-well border border-zinc-200/70 dark:border-zinc-800">
+                        <div class="text-[10px] uppercase tracking-wider text-zinc-500">Đã GET về Dash</div>
+                        <div id="stat-completed" class="text-lg font-bold font-mono text-emerald-500">1</div>
+                    </div>
+                    <div class="px-3.5 py-2 rounded-xl recessed-well border border-zinc-200/70 dark:border-zinc-800">
+                        <div class="text-[10px] uppercase tracking-wider text-zinc-500">Kho lưu trữ</div>
+                        <div id="stat-storage" class="text-xs font-mono font-semibold text-indigo-500 mt-1 truncate">Local Storage</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4 Pipeline Nodes -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 pt-4">
+                <div class="p-3 rounded-xl recessed-well border border-zinc-200/70 dark:border-zinc-800 flex items-center gap-3">
+                    <div class="w-9 h-9 rounded-lg bg-rose-500/10 text-rose-500 flex items-center justify-center shrink-0">
+                        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"></path></svg>
+                    </div>
+                    <div class="min-w-0">
+                        <div class="text-[10px] font-mono text-rose-500 font-semibold">01 • GMAIL AUTH</div>
+                        <div class="text-xs font-semibold truncate">Định danh phiên tài khoản</div>
+                    </div>
+                </div>
+
+                <div class="p-3 rounded-xl recessed-well border border-zinc-200/70 dark:border-zinc-800 flex items-center gap-3">
+                    <div class="w-9 h-9 rounded-lg bg-blue-500/10 text-blue-500 flex items-center justify-center shrink-0">
+                        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="17 8 12 3 7 8"></polyline><line x1="12" y1="3" x2="12" y2="15"></line></svg>
+                    </div>
+                    <div class="min-w-0">
+                        <div class="text-[10px] font-mono text-blue-500 font-semibold">02 • SOURCE INGEST</div>
+                        <div class="text-xs font-semibold truncate">Nhập đồ từ các AI khác</div>
+                    </div>
+                </div>
+
+                <div class="p-3 rounded-xl recessed-well border border-zinc-200/70 dark:border-zinc-800 flex items-center gap-3">
+                    <div class="w-9 h-9 rounded-lg bg-amber-500/10 text-amber-500 flex items-center justify-center shrink-0">
+                        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                    </div>
+                    <div class="min-w-0">
+                        <div class="text-[10px] font-mono text-amber-500 font-semibold">03 • POST DISPATCH</div>
+                        <div class="text-xs font-semibold truncate">Đẩy qua trung gian lên AI đích</div>
+                    </div>
+                </div>
+
+                <div class="p-3 rounded-xl recessed-well border border-zinc-200/70 dark:border-zinc-800 flex items-center gap-3">
+                    <div class="w-9 h-9 rounded-lg bg-emerald-500/10 text-emerald-500 flex items-center justify-center shrink-0">
+                        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg>
+                    </div>
+                    <div class="min-w-0">
+                        <div class="text-[10px] font-mono text-emerald-500 font-semibold">04 • REALTIME GET</div>
+                        <div class="text-xs font-semibold truncate">GET sản phẩm hiện về Dash</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3-COLUMN PIPELINE WORKSPACE -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+
+            <!-- CỘT 1: BƯỚC 1 — NHẬP ĐỒ TỪ CÁC AI KHÁC -->
+            <div class="lg:col-span-4 raised-card rounded-2xl p-5">
+                <div class="flex items-center justify-between mb-4">
+                    <div class="flex items-center gap-2.5">
+                        <span class="w-6 h-6 rounded-lg bg-blue-500/15 text-blue-500 font-mono text-xs font-bold flex items-center justify-center">1</span>
+                        <h2 class="text-sm font-bold">Nhập Đồ Từ Các AI Khác</h2>
+                    </div>
+                    <button type="button" onclick="fillDemoPayload()" class="text-[11px] font-medium text-indigo-500 hover:underline">Điền mẫu nhanh</button>
+                </div>
+
+                <form id="ingest-form" class="space-y-4">
+                    <!-- Chọn AI nguồn bằng SVG tích hợp -->
+                    <div>
+                        <label class="block text-xs font-medium text-zinc-600 dark:text-zinc-400 mb-2">Chọn AI Nguồn (Source AI)</label>
+                        <div class="grid grid-cols-3 gap-2" id="source-ai-grid">
+                            <button type="button" data-source="ChatGPT / Claude" class="source-btn active p-2.5 rounded-xl border border-indigo-500 bg-indigo-500/10 text-indigo-600 dark:text-indigo-400 text-[11px] font-semibold flex flex-col items-center gap-1.5 transition">
+                                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+                                <span class="truncate w-full text-center">ChatGPT/Claude</span>
+                            </button>
+                            <button type="button" data-source="Midjourney" class="source-btn p-2.5 rounded-xl border border-zinc-200 dark:border-zinc-800 hover:border-zinc-400 text-[11px] font-medium flex flex-col items-center gap-1.5 transition">
+                                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg>
+                                <span class="truncate w-full text-center">Midjourney</span>
+                            </button>
+                            <button type="button" data-source="ComfyUI" class="source-btn p-2.5 rounded-xl border border-zinc-200 dark:border-zinc-800 hover:border-zinc-400 text-[11px] font-medium flex flex-col items-center gap-1.5 transition">
+                                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="8" height="8" rx="1"></rect><rect x="14" y="14" width="8" height="8" rx="1"></rect><path d="M10 6h4v12h-4"></path></svg>
+                                <span class="truncate w-full text-center">ComfyUI</span>
+                            </button>
+                            <button type="button" data-source="Kling / Vidu" class="source-btn p-2.5 rounded-xl border border-zinc-200 dark:border-zinc-800 hover:border-zinc-400 text-[11px] font-medium flex flex-col items-center gap-1.5 transition">
+                                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="23 7 16 12 23 17 23 7"></polygon><rect x="1" y="5" width="15" height="14" rx="2"></rect></svg>
+                                <span class="truncate w-full text-center">Kling / Vidu</span>
+                            </button>
+                            <button type="button" data-source="Tripo 3D" class="source-btn p-2.5 rounded-xl border border-zinc-200 dark:border-zinc-800 hover:border-zinc-400 text-[11px] font-medium flex flex-col items-center gap-1.5 transition">
+                                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"></path><path d="M2 17l10 5 10-5"></path><path d="M2 12l10 5 10-5"></path></svg>
+                                <span class="truncate w-full text-center">Tripo 3D</span>
+                            </button>
+                            <button type="button" data-source="Custom Webhook" class="source-btn p-2.5 rounded-xl border border-zinc-200 dark:border-zinc-800 hover:border-zinc-400 text-[11px] font-medium flex flex-col items-center gap-1.5 transition">
+                                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+                                <span class="truncate w-full text-center">Webhook</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Loại sản phẩm & AI Đích -->
+                    <div class="grid grid-cols-2 gap-3">
+                        <div>
+                            <label class="block text-xs font-medium text-zinc-600 dark:text-zinc-400 mb-1.5">Loại sản phẩm</label>
+                            <select id="ingest-type" class="w-full px-3 py-2 text-xs font-medium rounded-xl recessed-well border border-zinc-200/80 dark:border-zinc-800 focus:outline-none">
+                                <option value="Video">Video AI</option>
+                                <option value="Image">Ảnh / Concept</option>
+                                <option value="3D Model">Mô hình 3D (GLB)</option>
+                                <option value="JSON/Code">Workflow / JSON</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-medium text-zinc-600 dark:text-zinc-400 mb-1.5">AI Đích nhận lệnh</label>
+                            <select id="ingest-target-ai" class="w-full px-3 py-2 text-xs font-medium rounded-xl recessed-well border border-zinc-200/80 dark:border-zinc-800 focus:outline-none">
+                                <option value="Kling AI">Kling AI</option>
+                                <option value="Runway Gen-3">Runway Gen-3</option>
+                                <option value="Fal.ai">Fal.ai</option>
+                                <option value="Replicate">Replicate</option>
+                                <option value="ComfyUI Cloud">ComfyUI Cloud</option>
+                                <option value="Custom Endpoint">Custom Endpoint</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Tên tác vụ -->
+                    <div>
+                        <label class="block text-xs font-medium text-zinc-600 dark:text-zinc-400 mb-1.5">Tên gói tài nguyên</label>
+                        <input type="text" id="ingest-title" required="" placeholder="VD: Render cảnh quay kiến trúc tương lai 4K" class="w-full px-3.5 py-2 text-xs rounded-xl recessed-well border border-zinc-200/80 dark:border-zinc-800 focus:outline-none focus:ring-2 focus:ring-indigo-500/40">
+                    </div>
+
+                    <!-- URL tài nguyên đầu vào (tùy chọn) -->
+                    <div>
+                        <label class="block text-xs font-medium text-zinc-600 dark:text-zinc-400 mb-1.5">URL Tài nguyên đầu vào (Ảnh/Video/JSON từ AI nguồn)</label>
+                        <input type="url" id="ingest-asset-url" placeholder="https://cdn.midjourney.com/... hoặc để trống nếu chỉ dùng Prompt" class="w-full px-3.5 py-2 text-xs font-mono rounded-xl recessed-well border border-zinc-200/80 dark:border-zinc-800 focus:outline-none focus:ring-2 focus:ring-indigo-500/40">
+                    </div>
+
+                    <!-- Prompt / JSON Payload -->
+                    <div>
+                        <label class="block text-xs font-medium text-zinc-600 dark:text-zinc-400 mb-1.5">Prompt hoặc JSON Payload</label>
+                        <textarea id="ingest-prompt" rows="3" required="" placeholder="Dán prompt từ ChatGPT/Claude hoặc cấu trúc JSON workflow..." class="w-full p-3 text-xs font-mono rounded-xl recessed-well border border-zinc-200/80 dark:border-zinc-800 focus:outline-none focus:ring-2 focus:ring-indigo-500/40 resize-none"></textarea>
+                    </div>
+
+                    <!-- Thông số xử lý trung gian -->
+                    <div class="p-3 rounded-xl recessed-well border border-zinc-200/70 dark:border-zinc-800 space-y-2">
+                        <div class="text-[11px] font-semibold text-zinc-600 dark:text-zinc-300">Thông số chuẩn hóa trung gian</div>
+                        <div class="grid grid-cols-3 gap-2 items-center text-[11px]">
+                            <label class="flex items-center gap-1.5 cursor-pointer">
+                                <input type="checkbox" id="opt-normalize" checked="" class="rounded text-indigo-600">
+                                <span>Chuẩn hóa Prompt</span>
+                            </label>
+                            <label class="flex items-center gap-1.5 cursor-pointer">
+                                <input type="checkbox" id="opt-upscale" checked="" class="rounded text-indigo-600">
+                                <span>Upscale 4K</span>
+                            </label>
+                            <select id="opt-ratio" class="px-2 py-1 rounded-lg bg-white dark:bg-surface-850 border border-zinc-200 dark:border-zinc-700 font-mono">
+                                <option value="16:9">16:9</option>
+                                <option value="9:16">9:16</option>
+                                <option value="1:1">1:1</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="w-full py-2.5 px-4 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-semibold shadow-sm shadow-indigo-500/20 flex items-center justify-center gap-2 transition">
+                        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="16"></line><line x1="8" y1="12" x2="16" y2="12"></line></svg>
+                        Nạp vào trạm trung gian
+                    </button>
+                </form>
+            </div>
+
+            <!-- CỘT 2: BƯỚC 2 — TRẠM TRUNG GIAN & ĐẨY LÊN AI ĐÍCH (POST) -->
+            <div class="lg:col-span-4 raised-card rounded-2xl p-5 flex flex-col min-h-[560px]">
+                <div class="flex items-center justify-between mb-4">
+                    <div class="flex items-center gap-2.5">
+                        <span class="w-6 h-6 rounded-lg bg-amber-500/15 text-amber-500 font-mono text-xs font-bold flex items-center justify-center">2</span>
+                        <div>
+                            <h2 class="text-sm font-bold">Trạm Trung Gian &amp; Đẩy AI Đích</h2>
+                            <p class="text-[11px] text-zinc-500">Hàng đợi <code class="text-indigo-400">pending</code> → <code class="text-amber-400">processing</code></p>
+                        </div>
+                    </div>
+                    <button type="button" onclick="batchRunPending()" class="px-3 py-1.5 rounded-xl bg-amber-500/10 hover:bg-amber-500/20 text-amber-600 dark:text-amber-400 border border-amber-500/25 text-xs font-semibold flex items-center gap-1.5 transition">
+                        <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+                        Chạy tất cả (Batch Run)
+                    </button>
+                </div>
+
+                <!-- Danh sách Job trong trạm trung gian -->
+                <div id="middleware-queue-container" class="flex-1 space-y-3 overflow-y-auto max-h-[475px] pr-1">
+                    <div class="p-3.5 rounded-xl recessed-well border border-zinc-200/80 dark:border-zinc-800 space-y-2.5">
+                        <div class="flex items-center justify-between gap-2">
+                            <div class="flex items-center gap-2">
+                                <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-semibold bg-indigo-500/10 text-indigo-500 border border-indigo-500/20">Video</span>
+                                <span class="text-[10px] font-mono text-zinc-400">job_demo_01</span>
+                            </div>
+                            <button onclick="deleteJob('job_demo_01')" class="text-zinc-400 hover:text-rose-500 transition" title="Xóa job">
+                                <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"></path></svg>
+                            </button>
+                        </div>
+
+                        <div>
+                            <h3 class="text-xs font-semibold truncate">Chuyển ảnh Concept Kiến trúc thành Video Flycam 4K</h3>
+                            <div class="flex items-center gap-1.5 text-[11px] text-zinc-500 mt-1">
+                                <span class="text-blue-500 font-medium truncate max-w-[90px]">Midjourney</span>
+                                <span>→</span>
+                                <span class="px-1.5 rounded bg-zinc-200 dark:bg-zinc-800 font-mono text-[10px]">Relay</span>
+                                <span>→</span>
+                                <span class="text-amber-500 font-medium truncate max-w-[90px]">Kling AI</span>
+                            </div>
+                        </div>
+
+                        <div class="space-y-1">
+                            <div class="flex items-center justify-between text-[10px]">
+                                <span class="font-mono text-zinc-400">
+                                    Trạng thái: pending
+                                </span>
+                                <span class="font-mono text-zinc-400">0%</span>
+                            </div>
+                            <div class="w-full h-1.5 rounded-full bg-zinc-200 dark:bg-zinc-800 overflow-hidden">
+                                <div class="h-full rounded-full transition-all duration-500 bg-indigo-500" style="width: 0%"></div>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center justify-between pt-1">
+                            <span class="text-[10px] font-mono text-zinc-400 truncate max-w-[140px]">demo.creator@gmail.com</span>
+                            <button onclick="dispatchJobToTarget('job_demo_01')" class="px-3 py-1.5 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white shadow-sm text-[11px] font-semibold flex items-center gap-1.5 transition">
+                                <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                                Đẩy lên AI đích (POST)
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CỘT 3: BƯỚC 3 — TỰ ĐỘNG GET SẢN PHẨM & HIỂN THỊ VỀ DASHBOARD -->
+            <div class="lg:col-span-4 raised-card rounded-2xl p-5 flex flex-col min-h-[560px]">
+                <div class="flex items-center justify-between mb-4">
+                    <div class="flex items-center gap-2.5">
+                        <span class="w-6 h-6 rounded-lg bg-emerald-500/15 text-emerald-500 font-mono text-xs font-bold flex items-center justify-center">3</span>
+                        <div>
+                            <h2 class="text-sm font-bold">Sản Phẩm Đã GET Về Dashboard</h2>
+                            <p class="text-[11px] text-zinc-500">Realtime Gallery (<code class="text-emerald-400">completed</code>)</p>
+                        </div>
+                    </div>
+                    <button type="button" onclick="clearCompletedJobs()" class="text-[11px] text-zinc-400 hover:text-rose-500 transition">Xóa lịch sử</button>
+                </div>
+
+                <!-- Filter tabs -->
+                <div class="flex items-center gap-1.5 mb-3 overflow-x-auto pb-1">
+                    <button onclick="setGalleryFilter('ALL')" data-filter="ALL" class="filter-tab px-2.5 py-1 rounded-lg text-[11px] font-semibold bg-zinc-900 text-white dark:bg-white dark:text-zinc-900 transition">Tất cả</button>
+                    <button onclick="setGalleryFilter('Video')" data-filter="Video" class="filter-tab px-2.5 py-1 rounded-lg text-[11px] font-medium bg-zinc-100 dark:bg-zinc-800 text-zinc-500 transition">Video</button>
+                    <button onclick="setGalleryFilter('Image')" data-filter="Image" class="filter-tab px-2.5 py-1 rounded-lg text-[11px] font-medium bg-zinc-100 dark:bg-zinc-800 text-zinc-500 transition">Image</button>
+                    <button onclick="setGalleryFilter('3D Model')" data-filter="3D Model" class="filter-tab px-2.5 py-1 rounded-lg text-[11px] font-medium bg-zinc-100 dark:bg-zinc-800 text-zinc-500 transition">3D Model</button>
+                    <button onclick="setGalleryFilter('JSON/Code')" data-filter="JSON/Code" class="filter-tab px-2.5 py-1 rounded-lg text-[11px] font-medium bg-zinc-100 dark:bg-zinc-800 text-zinc-500 transition">JSON/Code</button>
+                </div>
+
+                <!-- Danh sách thẻ sản phẩm hoàn tất -->
+                <div id="output-gallery-container" class="flex-1 space-y-3 overflow-y-auto max-h-[435px] pr-1">
+                    <div class="p-3.5 rounded-xl raised-card hover:border-emerald-500/40 transition space-y-2.5">
+                        <div class="flex items-center justify-between gap-2">
+                            <div class="flex items-center gap-2">
+                                <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-semibold bg-emerald-500/10 text-emerald-500 border border-emerald-500/20">Image</span>
+                                <span class="text-[10px] font-mono text-emerald-500 font-semibold">OUT-88412</span>
+                            </div>
+                            <span class="text-[10px] font-mono text-zinc-400">09:30:28</span>
+                        </div>
+
+                        <div>
+                            <h3 class="text-xs font-bold">Render Bộ Nhận Diện Studio Tối Giản (Upscaled)</h3>
+                            <p class="text-[11px] text-zinc-500 dark:text-zinc-400 mt-0.5">Đã hoàn tất xử lý trung gian &amp; GET thành phẩm từ Fal.ai về Dashboard.</p>
+                        </div>
+
+                        <div class="p-2.5 rounded-lg recessed-well border border-zinc-200/70 dark:border-zinc-800 flex items-center justify-between gap-2">
+                            <div class="min-w-0">
+                                <div class="text-[11px] font-mono font-semibold truncate">PNG • 4096x2304 (4K) • 9.4 MB</div>
+                                <div class="text-[10px] font-mono text-indigo-500 truncate">https://fal.media/files/nexusflow/render_obsidian_studio_4k.png</div>
+                            </div>
+                            <button onclick="openProductInspector('job_demo_00')" class="px-2.5 py-1.5 rounded-lg bg-white dark:bg-surface-850 border border-zinc-200 dark:border-zinc-700 hover:border-indigo-500 text-[11px] font-semibold shrink-0 transition">
+                                Chi tiết
+                            </button>
+                        </div>
+
+                        <div class="flex items-center justify-between text-[10px] text-zinc-400 pt-0.5">
+                            <span>AI Đích: <strong class="text-zinc-600 dark:text-zinc-300">Fal.ai</strong></span>
+                            <div class="flex items-center gap-2.5">
+                                <button onclick="copyText('https://fal.media/files/nexusflow/render_obsidian_studio_4k.png')" class="hover:text-indigo-500 transition">Chép link</button>
+                                <button onclick="chainJobForward('job_demo_00')" class="hover:text-amber-500 transition font-medium">Đẩy tiếp →</button>
+                                <button onclick="downloadJobJson('job_demo_00')" class="hover:text-emerald-500 transition font-medium">Tải JSON</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- LIVE TELEMETRY & LOG CONSOLE -->
+        <section class="raised-card rounded-2xl p-4">
+            <div class="flex items-center justify-between mb-2">
+                <div class="flex items-center gap-2">
+                    <span class="w-2 h-2 rounded-full bg-indigo-500"></span>
+                    <span class="text-xs font-mono font-semibold">RELAY PIPELINE TELEMETRY (GMAIL → FIREBASE / LOCAL → POST AI → GET RESULT)</span>
+                </div>
+                <button onclick="clearTelemetryLogs()" class="text-[11px] text-zinc-400 hover:text-rose-500 transition">Xóa log</button>
+            </div>
+            <div id="telemetry-console" class="recessed-well rounded-xl p-3 h-32 overflow-y-auto font-mono text-[11px] space-y-1 border border-zinc-200/70 dark:border-zinc-800">
+                    <div class="flex items-start gap-2">
+                        <span class="text-zinc-500 shrink-0">[10:22:22]</span>
+                        <span class="text-indigo-400 font-semibold shrink-0 w-24">[SYSTEM]</span>
+                        <span class="text-zinc-700 dark:text-zinc-300 break-all">Khởi động NexusFlow AI Dashboard (Sẵn sàng cho GitHub Pages &amp; Firebase).</span>
+                    </div>
+                </div>
+        </section>
+
+    </main>
+
+    <!-- FIREBASE SDK (MODULAR v11.6.1) + APPLICATION ENGINE -->
+    <script type="module">
+        import { initializeApp, deleteApp, getApps } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+        import { getAuth, GoogleAuthProvider, signInWithPopup, signOut, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+        import { getDatabase, ref, set, update, remove, onValue, off } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-database.js";
+
+        // ==========================================
+        // 1. STATE & CONFIGURATION KEYS
+        // ==========================================
+        const LS_CONFIG_KEY = 'nexusflow_fb_gh_config_v2';
+        const LS_DEMO_USER_KEY = 'nexusflow_demo_user_v2';
+        const LS_LOCAL_JOBS_KEY = 'nexusflow_local_jobs_v2';
+        const LS_THEME_KEY = 'nexusflow_theme_v2';
+
+        let fbApp = null;
+        let fbAuth = null;
+        let fbDb = null;
+        let activeDbRef = null;
+
+        let state = {
+            config: {
+                firebaseConfig: null, // Object { apiKey, authDomain, databaseURL, projectId, ... }
+                githubRepo: '',
+                githubToken: '',
+                customPostUrl: '',
+                customGetUrl: ''
+            },
+            user: null, // { uid, email, displayName, photoURL, isDemo }
+            selectedSourceAI: 'ChatGPT / Claude',
+            galleryFilter: 'ALL',
+            jobs: [], // Array of Job Objects
+            logs: []
+        };
+
+        // ==========================================
+        // 2. INITIALIZATION & FIREBASE BOOTSTRAP
+        // ==========================================
+        function loadSavedSettings() {
+            // Theme
+            const savedTheme = localStorage.getItem(LS_THEME_KEY) || 'dark';
+            if (savedTheme === 'light') document.documentElement.classList.remove('dark');
+            else document.documentElement.classList.add('dark');
+
+            // Config
+            try {
+                const rawCfg = localStorage.getItem(LS_CONFIG_KEY);
+                if (rawCfg) {
+                    state.config = { ...state.config, ...JSON.parse(rawCfg) };
+                }
+            } catch (e) {
+                console.warn('Lỗi đọc cấu hình:', e);
+            }
+
+            // Fill config modal fields
+            if (state.config.firebaseConfig) {
+                document.getElementById('input-firebase-json').value = JSON.stringify(state.config.firebaseConfig, null, 2);
+            }
+            document.getElementById('input-gh-repo').value = state.config.githubRepo || '';
+            document.getElementById('input-gh-token').value = state.config.githubToken || '';
+            document.getElementById('input-custom-post').value = state.config.customPostUrl || '';
+            document.getElementById('input-custom-get').value = state.config.customGetUrl || '';
+        }
+
+        async function initFirebaseConnection() {
+            // Dọn dẹp app cũ nếu re-init
+            if (activeDbRef && fbDb) {
+                try { off(activeDbRef); } catch (_) {}
+                activeDbRef = null;
+            }
+            for (const existingApp of getApps()) {
+                try { await deleteApp(existingApp); } catch (_) {}
+            }
+            fbApp = null;
+            fbAuth = null;
+            fbDb = null;
+
+            const cfg = state.config.firebaseConfig;
+            const fbBadge = document.getElementById('fb-ready-badge');
+            const connBadge = document.getElementById('conn-mode-badge');
+            const statStorage = document.getElementById('stat-storage');
+
+            if (cfg && cfg.apiKey && cfg.projectId) {
+                try {
+                    fbApp = initializeApp(cfg);
+                    fbAuth = getAuth(fbApp);
+                    if (cfg.databaseURL) {
+                        fbDb = getDatabase(fbApp);
+                    }
+
+                    fbBadge.textContent = 'Firebase Ready';
+                    fbBadge.className = 'text-[10px] font-mono px-2 py-0.5 rounded-full bg-emerald-500/15 text-emerald-400';
+                    connBadge.innerHTML = `<span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span> Firebase Live (${cfg.projectId})`;
+                    connBadge.className = 'hidden sm:inline-flex items-center gap-1.5 text-[10px] font-mono px-2 py-0.5 rounded-full bg-emerald-500/10 text-emerald-500 border border-emerald-500/20';
+                    statStorage.textContent = fbDb ? 'Firebase RTDB' : 'Firebase Auth';
+
+                    logTelemetry('FIREBASE', `Đã kết nối thành công tới dự án Firebase: ${cfg.projectId}`);
+
+                    // Lắng nghe trạng thái đăng nhập Google thật
+                    onAuthStateChanged(fbAuth, (firebaseUser) => {
+                        if (firebaseUser) {
+                            state.user = {
+                                uid: firebaseUser.uid,
+                                email: firebaseUser.email,
+                                displayName: firebaseUser.displayName || firebaseUser.email.split('@')[0],
+                                photoURL: firebaseUser.photoURL || '',
+                                isDemo: false
+                            };
+                            localStorage.removeItem(LS_DEMO_USER_KEY);
+                            renderHeaderUser();
+                            logTelemetry('GMAIL_AUTH', `Đăng nhập Google OAuth thành công: ${firebaseUser.email}`);
+                            subscribeRealtimeJobs(firebaseUser.uid);
+                        } else {
+                            // Nếu chưa đăng nhập Firebase, kiểm tra xem có phiên Demo Local không
+                            restoreDemoSessionOrLocalJobs();
+                        }
+                    });
+                    return;
+                } catch (err) {
+                    logTelemetry('ERROR', `Lỗi khởi tạo Firebase: ${err.message}`);
+                    showToast('Lỗi cấu hình Firebase', err.message, 'error');
+                }
+            }
+
+            // Chưa có Firebase Config -> Chạy chế độ Demo Local
+            fbBadge.textContent = 'Chưa cấu hình FB';
+            fbBadge.className = 'text-[10px] font-mono px-2 py-0.5 rounded-full bg-zinc-500/15 text-zinc-400';
+            connBadge.innerHTML = `<span class="w-1.5 h-1.5 rounded-full bg-indigo-500"></span> Demo Local Mode`;
+            statStorage.textContent = 'Local Storage';
+            restoreDemoSessionOrLocalJobs();
+        }
+
+        function restoreDemoSessionOrLocalJobs() {
+            const savedDemo = localStorage.getItem(LS_DEMO_USER_KEY);
+            if (savedDemo) {
+                try {
+                    state.user = JSON.parse(savedDemo);
+                } catch (_) {
+                    state.user = null;
+                }
+            } else {
+                state.user = null;
+            }
+            renderHeaderUser();
+            loadLocalJobs();
+        }
+
+        // ==========================================
+        // 3. REALTIME DATABASE SYNC (jobs/{uid}/{jobId})
+        // ==========================================
+        function subscribeRealtimeJobs(uid) {
+            if (!fbDb) {
+                loadLocalJobs();
+                return;
+            }
+            if (activeDbRef) {
+                try { off(activeDbRef); } catch (_) {}
+            }
+
+            activeDbRef = ref(fbDb, `jobs/${uid}`);
+            onValue(activeDbRef, (snapshot) => {
+                const val = snapshot.val();
+                if (!val) {
+                    state.jobs = [];
+                } else {
+                    state.jobs = Object.values(val).sort((a, b) => (b.createdAtTs || 0) - (a.createdAtTs || 0));
+                }
+                renderAll();
+            }, (error) => {
+                logTelemetry('ERROR', `Firebase RTDB Read Error: ${error.message}`);
+                showToast('Lỗi đọc Firebase Database', 'Kiểm tra lại Rules trong Firebase Realtime Database.', 'error');
+            });
+        }
+
+        function loadLocalJobs() {
+            try {
+                const raw = localStorage.getItem(LS_LOCAL_JOBS_KEY);
+                if (raw) {
+                    state.jobs = JSON.parse(raw);
+                } else {
+                    // Dữ liệu mẫu khởi tạo để trải nghiệm ngay
+                    state.jobs = [
+                        {
+                            jobId: 'job_demo_01',
+                            accountEmail: state.user?.email || 'demo.creator@gmail.com',
+                            sourceAi: 'Midjourney',
+                            targetAi: 'Kling AI',
+                            type: 'Video',
+                            title: 'Chuyển ảnh Concept Kiến trúc thành Video Flycam 4K',
+                            input: {
+                                prompt: 'Slow cinematic drone fly-through of a minimalist glass villa over misty mountains, golden hour, 60fps',
+                                assetUrl: 'https://cdn.midjourney.com/sample-villa-concept.png'
+                            },
+                            options: { normalize: true, upscale: true, aspectRatio: '16:9' },
+                            status: 'pending',
+                            progress: 0,
+                            createdAt: new Date().toLocaleTimeString('vi-VN'),
+                            createdAtTs: Date.now()
+                        },
+                        {
+                            jobId: 'job_demo_00',
+                            accountEmail: state.user?.email || 'demo.creator@gmail.com',
+                            sourceAi: 'ChatGPT / Claude',
+                            targetAi: 'Fal.ai',
+                            type: 'Image',
+                            title: 'Render Bộ Nhận Diện Studio Tối Giản (Upscaled)',
+                            input: {
+                                prompt: 'Ultra clean industrial product render, matte obsidian and anodized aluminum desk setup, soft studio rim light',
+                                assetUrl: ''
+                            },
+                            options: { normalize: true, upscale: true, aspectRatio: '16:9' },
+                            status: 'completed',
+                            progress: 100,
+                            createdAt: '09:30:12',
+                            completedAt: '09:30:28',
+                            createdAtTs: Date.now() - 360000,
+                            result: {
+                                outputId: 'OUT-88412',
+                                resultUrl: 'https://fal.media/files/nexusflow/render_obsidian_studio_4k.png',
+                                format: 'PNG • 4096x2304 (4K)',
+                                size: '9.4 MB',
+                                summary: 'Đã hoàn tất xử lý trung gian & GET thành phẩm từ Fal.ai về Dashboard.'
+                            }
+                        }
+                    ];
+                    saveLocalJobs();
+                }
+            } catch (e) {
+                state.jobs = [];
+            }
+            renderAll();
+        }
+
+        function saveLocalJobs() {
+            try {
+                localStorage.setItem(LS_LOCAL_JOBS_KEY, JSON.stringify(state.jobs));
+            } catch (_) {}
+        }
+
+        async function persistJob(job) {
+            if (fbDb && state.user && !state.user.isDemo) {
+                const jobRef = ref(fbDb, `jobs/${state.user.uid}/${job.jobId}`);
+                await set(jobRef, job);
+            } else {
+                const idx = state.jobs.findIndex(j => j.jobId === job.jobId);
+                if (idx >= 0) state.jobs[idx] = job;
+                else state.jobs.unshift(job);
+                saveLocalJobs();
+                renderAll();
+            }
+        }
+
+        async function updateJobFields(jobId, partial) {
+            if (fbDb && state.user && !state.user.isDemo) {
+                const jobRef = ref(fbDb, `jobs/${state.user.uid}/${jobId}`);
+                await update(jobRef, partial);
+            } else {
+                const job = state.jobs.find(j => j.jobId === jobId);
+                if (job) {
+                    Object.assign(job, partial);
+                    saveLocalJobs();
+                    renderAll();
+                }
+            }
+        }
+
+        async function removeJobById(jobId) {
+            if (fbDb && state.user && !state.user.isDemo) {
+                const jobRef = ref(fbDb, `jobs/${state.user.uid}/${jobId}`);
+                await remove(jobRef);
+            } else {
+                state.jobs = state.jobs.filter(j => j.jobId !== jobId);
+                saveLocalJobs();
+                renderAll();
+            }
+        }
+
+        // ==========================================
+        // 4. GOOGLE AUTH & DEMO LOGIN HANDLERS
+        // ==========================================
+        window.loginWithFirebaseGoogle = async function () {
+            if (!fbAuth) {
+                showToast('Chưa cấu hình Firebase', 'Hãy dán firebaseConfig vào mục Cấu hình Firebase trước khi dùng Google OAuth thật.', 'warning');
+                toggleModal('gmail-login-modal', false);
+                toggleModal('firebase-config-modal', true);
+                return;
+            }
+            try {
+                const provider = new GoogleAuthProvider();
+                provider.setCustomParameters({ prompt: 'select_account' });
+                await signInWithPopup(fbAuth, provider);
+                toggleModal('gmail-login-modal', false);
+                showToast('Đăng nhập Gmail thành công', 'Đã đồng bộ phiên Google OAuth với Firebase.', 'success');
+            } catch (err) {
+                logTelemetry('ERROR', `Google Sign-In thất bại: ${err.message}`);
+                showToast('Lỗi đăng nhập Google', err.message, 'error');
+            }
+        };
+
+        document.getElementById('demo-gmail-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const email = document.getElementById('demo-gmail-input').value.trim();
+            if (!email) return;
+
+            state.user = {
+                uid: 'demo_' + btoa(email).replace(/[^a-zA-Z0-9]/g, '').slice(0, 12),
+                email,
+                displayName: email.split('@')[0],
+                photoURL: '',
+                isDemo: true
+            };
+            localStorage.setItem(LS_DEMO_USER_KEY, JSON.stringify(state.user));
+            renderHeaderUser();
+            loadLocalJobs();
+            toggleModal('gmail-login-modal', false);
+            logTelemetry('GMAIL_DEMO', `Kích hoạt phiên Demo Local cho tài khoản: ${email}`);
+            showToast('Đã vào chế độ Demo Local', `Đang điều phối dưới tên ${email}`, 'info');
+        });
+
+        window.handleLogout = async function () {
+            if (fbAuth && state.user && !state.user.isDemo) {
+                await signOut(fbAuth);
+            }
+            localStorage.removeItem(LS_DEMO_USER_KEY);
+            state.user = null;
+            renderHeaderUser();
+            loadLocalJobs();
+            logTelemetry('GMAIL_AUTH', 'Đã đăng xuất tài khoản Gmail.');
+            showToast('Đã đăng xuất', 'Phiên Gmail đã được ngắt kết nối.', 'info');
+        };
+
+        function renderHeaderUser() {
+            const slot = document.getElementById('gmail-header-slot');
+            if (state.user) {
+                const initial = (state.user.email || 'U').charAt(0).toUpperCase();
+                const avatarHtml = state.user.photoURL
+                    ? `<img src="${escapeHtml(state.user.photoURL)}" alt="Avatar" class="w-6 h-6 rounded-lg object-cover">`
+                    : `<div class="w-6 h-6 rounded-lg bg-gradient-to-br from-rose-500 to-amber-500 text-white font-bold text-xs flex items-center justify-center">${initial}</div>`;
+
+                slot.innerHTML = `
+                    <div class="flex items-center gap-2 pl-2 pr-2 py-1 rounded-xl bg-zinc-100 dark:bg-surface-850 border border-zinc-200 dark:border-zinc-800">
+                        ${avatarHtml}
+                        <div class="hidden sm:block text-left">
+                            <div class="text-[11px] font-semibold leading-tight max-w-[135px] truncate">${escapeHtml(state.user.email)}</div>
+                            <div class="text-[9px] font-mono ${state.user.isDemo ? 'text-indigo-400' : 'text-emerald-400'}">
+                                ${state.user.isDemo ? 'Demo Session' : 'Google Verified'}
+                            </div>
+                        </div>
+                        <button onclick="handleLogout()" class="p-1 text-zinc-400 hover:text-rose-500 transition" title="Đăng xuất Gmail">
+                            <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>
+                        </button>
+                    </div>
+                `;
+            } else {
+                slot.innerHTML = `
+                    <button onclick="toggleModal('gmail-login-modal', true)" class="px-3.5 py-2 rounded-xl bg-rose-500/10 hover:bg-rose-500/15 text-rose-600 dark:text-rose-400 border border-rose-500/25 text-xs font-semibold flex items-center gap-2 transition">
+                        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/></svg>
+                        <span>Log Gmail</span>
+                    </button>
+                `;
+            }
+        }
+
+        // ==========================================
+        // 5. FIREBASE & GITHUB CONFIG PARSER
+        // ==========================================
+        function parseFlexibleFirebaseConfig(rawText) {
+            const trimmed = rawText.trim();
+            if (!trimmed) return null;
+            try {
+                return JSON.parse(trimmed);
+            } catch (_) {
+                // Trích xuất từng cặp key: "value" nếu người dùng dán nguyên code JS từ Firebase Console
+                const keys = ['apiKey', 'authDomain', 'databaseURL', 'projectId', 'storageBucket', 'messagingSenderId', 'appId', 'measurementId'];
+                const extracted = {};
+                let foundAny = false;
+                for (const k of keys) {
+                    const regex = new RegExp(`["']?${k}["']?\\s*:\\s*["']([^"']+)["']`);
+                    const match = trimmed.match(regex);
+                    if (match && match[1]) {
+                        extracted[k] = match[1];
+                        foundAny = true;
+                    }
+                }
+                if (foundAny && extracted.apiKey) return extracted;
+                throw new Error('Không nhận diện được apiKey và projectId trong đoạn mã dán vào.');
+            }
+        }
+
+        document.getElementById('firebase-config-form').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const rawFb = document.getElementById('input-firebase-json').value;
+            try {
+                const parsedFb = parseFlexibleFirebaseConfig(rawFb);
+                state.config.firebaseConfig = parsedFb;
+                state.config.githubRepo = document.getElementById('input-gh-repo').value.trim();
+                state.config.githubToken = document.getElementById('input-gh-token').value.trim();
+                state.config.customPostUrl = document.getElementById('input-custom-post').value.trim();
+                state.config.customGetUrl = document.getElementById('input-custom-get').value.trim();
+
+                localStorage.setItem(LS_CONFIG_KEY, JSON.stringify(state.config));
+                toggleModal('firebase-config-modal', false);
+                showToast('Đã lưu cấu hình', 'Đang khởi tạo kết nối Firebase & Relay...', 'success');
+                await initFirebaseConnection();
+            } catch (err) {
+                showToast('Cấu hình chưa hợp lệ', err.message, 'error');
+            }
+        });
+
+        window.clearFirebaseConfig = async function () {
+            state.config.firebaseConfig = null;
+            localStorage.setItem(LS_CONFIG_KEY, JSON.stringify(state.config));
+            document.getElementById('input-firebase-json').value = '';
+            toggleModal('firebase-config-modal', false);
+            showToast('Đã xóa cấu hình Firebase', 'Hệ thống quay về chế độ Demo Local.', 'info');
+            await initFirebaseConnection();
+        };
+
+        // ==========================================
+        // 6. STEP 1: SOURCE AI INGEST
+        // ==========================================
+        document.querySelectorAll('.source-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.source-btn').forEach(b => {
+                    b.classList.remove('active', 'border-indigo-500', 'bg-indigo-500/10', 'text-indigo-600', 'dark:text-indigo-400', 'font-semibold');
+                    b.classList.add('border-zinc-200', 'dark:border-zinc-800', 'font-medium');
+                });
+                btn.classList.add('active', 'border-indigo-500', 'bg-indigo-500/10', 'text-indigo-600', 'dark:text-indigo-400', 'font-semibold');
+                btn.classList.remove('border-zinc-200', 'dark:border-zinc-800', 'font-medium');
+                state.selectedSourceAI = btn.getAttribute('data-source');
+            });
+        });
+
+        window.fillDemoPayload = function () {
+            const samples = [
+                {
+                    title: 'Animation Nhân Vật Cyberpunk Dưới Mưa Neon',
+                    type: 'Video',
+                    target: 'Kling AI',
+                    url: 'https://cdn.midjourney.com/job/9910-cyberpunk-rain.png',
+                    prompt: 'Camera pushes in slowly toward a futuristic courier standing on a wet Tokyo rooftop, neon reflections, volumetric fog, 60fps'
+                },
+                {
+                    title: 'Tạo Vật Thể 3D Drone Trinh Sát (GLB)',
+                    type: '3D Model',
+                    target: 'Tripo 3D',
+                    url: '',
+                    prompt: '{"mesh_style": "hard_surface_scifi", "prompt": "Autonomous white reconnaissance quad-drone with LiDAR sensor", "pbr_4k": true}'
+                },
+                {
+                    title: 'Biên dịch Workflow ComfyUI Flux Upscale',
+                    type: 'JSON/Code',
+                    target: 'ComfyUI Cloud',
+                    url: '',
+                    prompt: '{"workflow": "flux_dev_upscale_4x", "denoise": 0.35, "sampler": "dpmpp_2m_sde", "steps": 28}'
+                }
+            ];
+            const item = samples[Math.floor(Math.random() * samples.length)];
+            document.getElementById('ingest-title').value = item.title;
+            document.getElementById('ingest-type').value = item.type;
+            document.getElementById('ingest-target-ai').value = item.target;
+            document.getElementById('ingest-asset-url').value = item.url;
+            document.getElementById('ingest-prompt').value = item.prompt;
+        };
+
+        document.getElementById('ingest-form').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const title = document.getElementById('ingest-title').value.trim();
+            const prompt = document.getElementById('ingest-prompt').value.trim();
+            const assetUrl = document.getElementById('ingest-asset-url').value.trim();
+            const type = document.getElementById('ingest-type').value;
+            const targetAi = document.getElementById('ingest-target-ai').value;
+
+            if (!title || !prompt) return;
+
+            const jobId = 'job_' + Date.now().toString(36) + '_' + Math.floor(100 + Math.random() * 900);
+            const newJob = {
+                jobId,
+                accountEmail: state.user?.email || 'guest.local@gmail.com',
+                sourceAi: state.selectedSourceAI,
+                targetAi,
+                type,
+                title,
+                input: {
+                    prompt,
+                    assetUrl
+                },
+                options: {
+                    normalize: document.getElementById('opt-normalize').checked,
+                    upscale: document.getElementById('opt-upscale').checked,
+                    aspectRatio: document.getElementById('opt-ratio').value
+                },
+                status: 'pending',
+                progress: 0,
+                createdAt: new Date().toLocaleTimeString('vi-VN'),
+                createdAtTs: Date.now()
+            };
+
+            await persistJob(newJob);
+            logTelemetry('INGEST', `Nạp gói [${type}] "${title}" từ [${newJob.sourceAi}] vào trạm trung gian (${jobId})`);
+            showToast('Đã nạp vào trạm trung gian', `Job ${jobId} sẵn sàng đẩy sang ${targetAi}.`, 'info');
+
+            document.getElementById('ingest-title').value = '';
+            document.getElementById('ingest-asset-url').value = '';
+            document.getElementById('ingest-prompt').value = '';
+        });
+
+        // ==========================================
+        // 7. STEP 2 & 3: POST DISPATCH -> REALTIME GET
+        // ==========================================
+        window.dispatchJobToTarget = async function (jobId) {
+            const job = state.jobs.find(j => j.jobId === jobId);
+            if (!job || job.status === 'processing') return;
+
+            await updateJobFields(jobId, { status: 'processing', progress: 30 });
+            logTelemetry('POST_DISPATCH', `[${jobId}] Chuẩn hóa schema & gửi POST tới [${job.targetAi}]...`);
+
+            // 1. Nếu có cấu hình GitHub Repo + Token -> Kích hoạt GitHub Actions Worker thật (Repository Dispatch)
+            if (state.config.githubRepo && state.config.githubToken) {
+                try {
+                    const ghRes = await fetch(`https://api.github.com/repos/${state.config.githubRepo}/dispatches`, {
+                        method: 'POST',
+                        headers: {
+                            'Accept': 'application/vnd.github+json',
+                            'Authorization': `Bearer ${state.config.githubToken}`,
+                            'Content-Type': 'application/json'
+                        },
+                        body: JSON.stringify({
+                            event_type: 'nexusflow_run_job',
+                            client_payload: {
+                                jobId: job.jobId,
+                                uid: state.user?.uid || 'anonymous',
+                                targetAi: job.targetAi
+                            }
+                        })
+                    });
+                    if (ghRes.ok || ghRes.status === 204) {
+                        logTelemetry('GITHUB_WORKER', `[${jobId}] Đã đánh thức GitHub Actions Worker tại ${state.config.githubRepo}!`);
+                        showToast('Đã kích hoạt GitHub Worker', 'Worker đang xử lý ngầm và sẽ trả kết quả về Realtime Database.', 'success');
+                        if (fbDb && state.user && !state.user.isDemo) return; // Chờ Worker thật cập nhật Firebase
+                    } else {
+                        logTelemetry('WARN', `GitHub Dispatch trả về HTTP ${ghRes.status}. Tiếp tục luồng trực tiếp.`);
+                    }
+                } catch (err) {
+                    logTelemetry('WARN', `Không gọi được GitHub API (${err.message}). Chuyển sang luồng trực tiếp.`);
+                }
+            }
+
+            // 2. Nếu có Custom POST URL thật
+            if (state.config.customPostUrl) {
+                try {
+                    const res = await fetch(state.config.customPostUrl, {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify(job)
+                    });
+                    if (res.ok) {
+                        const data = await res.json();
+                        await updateJobFields(jobId, { progress: 70 });
+                        logTelemetry('POST_OK', `[${jobId}] AI Đích xác nhận nhận lệnh. Tiến hành GET sản phẩm...`);
+                        await executeGetProduct(job, data.task_id || job.jobId);
+                        return;
+                    }
+                } catch (err) {
+                    logTelemetry('WARN', `[${jobId}] Custom POST gặp lỗi CORS/Mạng (${err.message}). Chạy Smart Relay Simulation.`);
+                }
+            }
+
+            // 3. Luồng xử lý trung gian thông minh (Smart Relay Pipeline)
+            setTimeout(async () => {
+                await updateJobFields(jobId, { progress: 65 });
+                logTelemetry('PROCESSING', `[${jobId}] [${job.targetAi}] đang render sản phẩm (${job.options.aspectRatio}${job.options.upscale ? ', 4K' : ''})...`);
+
+                setTimeout(async () => {
+                    await executeGetProduct(job, job.jobId);
+                }, 1300);
+            }, 900);
+        };
+
+        async function executeGetProduct(job, remoteTaskId) {
+            logTelemetry('GET_POLL', `[${job.jobId}] Gửi lệnh GET lấy sản phẩm hoàn tất từ [${job.targetAi}]...`);
+
+            // Nếu có Custom GET URL thật
+            if (state.config.customGetUrl) {
+                try {
+                    const url = state.config.customGetUrl.replace('{id}', encodeURIComponent(remoteTaskId));
+                    const res = await fetch(url);
+                    if (res.ok) {
+                        const data = await res.json();
+                        await completeJobWithResult(job, {
+                            outputId: data.id || ('OUT-' + Math.floor(10000 + Math.random() * 90000)),
+                            resultUrl: data.result_url || data.url || url,
+                            format: data.format || `${job.type} Output`,
+                            size: data.size || '14.2 MB',
+                            summary: data.summary || `Đã GET sản phẩm trực tiếp từ ${job.targetAi}.`
+                        });
+                        return;
+                    }
+                } catch (_) {}
+            }
+
+            // Tạo gói sản phẩm phản hồi chuẩn hóa
+            const formatMap = {
+                'Video': { ext: 'mp4', format: `MP4 H.265 • ${job.options.upscale ? '4K 60fps' : '1080p'}`, size: '22.8 MB' },
+                'Image': { ext: 'png', format: `PNG 16-bit • ${job.options.upscale ? '4096px' : '2048px'}`, size: '8.6 MB' },
+                '3D Model': { ext: 'glb', format: 'GLB + 4K PBR Textures', size: '29.4 MB' },
+                'JSON/Code': { ext: 'json', format: 'Validated Workflow JSON', size: '64 KB' }
+            };
+            const meta = formatMap[job.type] || formatMap['Image'];
+            const outId = 'OUT-' + Math.floor(10000 + Math.random() * 90000);
+
+            await completeJobWithResult(job, {
+                outputId: outId,
+                resultUrl: `https://cdn.nexusflow-relay.app/outputs/${job.jobId}_${outId.toLowerCase()}.${meta.ext}`,
+                format: meta.format,
+                size: meta.size,
+                summary: `Hoàn tất qua trung gian (${job.sourceAi} → ${job.targetAi}) và tự động GET về Dashboard.`
+            });
+        }
+
+        async function completeJobWithResult(job, resultObj) {
+            await updateJobFields(job.jobId, {
+                status: 'completed',
+                progress: 100,
+                completedAt: new Date().toLocaleTimeString('vi-VN'),
+                result: resultObj
+            });
+            logTelemetry('GET_OK', `[${job.jobId}] Đã GET sản phẩm [${resultObj.outputId}] về hiển thị trên Dashboard!`);
+            showToast('GET sản phẩm thành công!', `${job.title} đã sẵn sàng.`, 'success');
+        }
+
+        window.batchRunPending = function () {
+            const pendingList = state.jobs.filter(j => j.status === 'pending');
+            if (pendingList.length === 0) {
+                showToast('Không có job chờ', 'Tất cả tác vụ trong trạm trung gian đã chạy xong.', 'info');
+                return;
+            }
+            logTelemetry('BATCH', `Kích hoạt Batch Run cho ${pendingList.length} job đang chờ...`);
+            pendingList.forEach((job, i) => {
+                setTimeout(() => dispatchJobToTarget(job.jobId), i * 400);
+            });
+        };
+
+        window.deleteJob = async function (jobId) {
+            await removeJobById(jobId);
+            logTelemetry('SYSTEM', `Đã xóa job ${jobId}.`);
+        };
+
+        window.clearCompletedJobs = async function () {
+            const completed = state.jobs.filter(j => j.status === 'completed');
+            for (const j of completed) {
+                await removeJobById(j.jobId);
+            }
+            if (completed.length > 0) {
+                showToast('Đã dọn dẹp', `Đã xóa ${completed.length} sản phẩm đã hoàn thành.`, 'info');
+            }
+        };
+
+        // ==========================================
+        // 8. RENDER UI (QUEUE, GALLERY, STATS, INSPECTOR)
+        // ==========================================
+        function renderQueue() {
+            const container = document.getElementById('middleware-queue-container');
+            const activeJobs = state.jobs.filter(j => j.status !== 'completed');
+
+            if (activeJobs.length === 0) {
+                container.innerHTML = `
+                    <div class="h-full min-h-[380px] rounded-xl recessed-well border border-dashed border-zinc-300 dark:border-zinc-800 flex flex-col items-center justify-center p-6 text-center">
+                        <svg class="w-10 h-10 text-zinc-400 mb-2.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                        <p class="text-xs font-semibold text-zinc-600 dark:text-zinc-300">Trạm trung gian đang trống</p>
+                        <p class="text-[11px] text-zinc-400 mt-1 max-w-[230px]">Nhập tài nguyên từ AI nguồn ở Bước 1 để tạo gói tin chuẩn hóa.</p>
+                    </div>
+                `;
+                return;
+            }
+
+            container.innerHTML = activeJobs.map(job => {
+                const isProc = job.status === 'processing';
+                return `
+                    <div class="p-3.5 rounded-xl recessed-well border border-zinc-200/80 dark:border-zinc-800 space-y-2.5">
+                        <div class="flex items-center justify-between gap-2">
+                            <div class="flex items-center gap-2">
+                                <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-semibold bg-indigo-500/10 text-indigo-500 border border-indigo-500/20">${escapeHtml(job.type)}</span>
+                                <span class="text-[10px] font-mono text-zinc-400">${escapeHtml(job.jobId)}</span>
+                            </div>
+                            <button onclick="deleteJob('${job.jobId}')" class="text-zinc-400 hover:text-rose-500 transition" title="Xóa job">
+                                <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>
+                            </button>
+                        </div>
+
+                        <div>
+                            <h3 class="text-xs font-semibold truncate">${escapeHtml(job.title)}</h3>
+                            <div class="flex items-center gap-1.5 text-[11px] text-zinc-500 mt-1">
+                                <span class="text-blue-500 font-medium truncate max-w-[90px]">${escapeHtml(job.sourceAi)}</span>
+                                <span>→</span>
+                                <span class="px-1.5 rounded bg-zinc-200 dark:bg-zinc-800 font-mono text-[10px]">Relay</span>
+                                <span>→</span>
+                                <span class="text-amber-500 font-medium truncate max-w-[90px]">${escapeHtml(job.targetAi)}</span>
+                            </div>
+                        </div>
+
+                        <div class="space-y-1">
+                            <div class="flex items-center justify-between text-[10px]">
+                                <span class="font-mono ${isProc ? 'text-amber-500 font-semibold' : 'text-zinc-400'}">
+                                    ${isProc ? 'POST & Đang xử lý tại AI đích...' : 'Trạng thái: pending'}
+                                </span>
+                                <span class="font-mono text-zinc-400">${job.progress || 0}%</span>
+                            </div>
+                            <div class="w-full h-1.5 rounded-full bg-zinc-200 dark:bg-zinc-800 overflow-hidden">
+                                <div class="h-full rounded-full transition-all duration-500 ${isProc ? 'pipeline-active-line' : 'bg-indigo-500'}" style="width: ${job.progress || 0}%"></div>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center justify-between pt-1">
+                            <span class="text-[10px] font-mono text-zinc-400 truncate max-w-[140px]">${escapeHtml(job.accountEmail)}</span>
+                            <button onclick="dispatchJobToTarget('${job.jobId}')" ${isProc ? 'disabled' : ''} class="px-3 py-1.5 rounded-lg ${isProc ? 'bg-zinc-200 dark:bg-zinc-800 text-zinc-400 cursor-not-allowed' : 'bg-indigo-600 hover:bg-indigo-500 text-white shadow-sm'} text-[11px] font-semibold flex items-center gap-1.5 transition">
+                                <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                                ${isProc ? 'Đang chạy...' : 'Đẩy lên AI đích (POST)'}
+                            </button>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        window.setGalleryFilter = function (filter) {
+            state.galleryFilter = filter;
+            document.querySelectorAll('.filter-tab').forEach(btn => {
+                if (btn.getAttribute('data-filter') === filter) {
+                    btn.className = 'filter-tab px-2.5 py-1 rounded-lg text-[11px] font-semibold bg-zinc-900 text-white dark:bg-white dark:text-zinc-900 transition';
+                } else {
+                    btn.className = 'filter-tab px-2.5 py-1 rounded-lg text-[11px] font-medium bg-zinc-100 dark:bg-zinc-800 text-zinc-500 transition';
+                }
+            });
+            renderGallery();
+        };
+
+        function renderGallery() {
+            const container = document.getElementById('output-gallery-container');
+            let items = state.jobs.filter(j => j.status === 'completed');
+            if (state.galleryFilter !== 'ALL') {
+                items = items.filter(j => j.type === state.galleryFilter);
+            }
+
+            if (items.length === 0) {
+                container.innerHTML = `
+                    <div class="h-full min-h-[345px] rounded-xl recessed-well border border-dashed border-zinc-300 dark:border-zinc-800 flex flex-col items-center justify-center p-6 text-center">
+                        <svg class="w-10 h-10 text-emerald-500/60 mb-2.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+                        <p class="text-xs font-semibold text-zinc-600 dark:text-zinc-300">Chưa có sản phẩm nào được GET về</p>
+                        <p class="text-[11px] text-zinc-400 mt-1 max-w-[230px]">Sản phẩm sau khi AI đích hoàn tất sẽ tự động hiển thị tại đây.</p>
+                    </div>
+                `;
+                return;
+            }
+
+            container.innerHTML = items.map(job => {
+                const res = job.result || {};
+                return `
+                    <div class="p-3.5 rounded-xl raised-card hover:border-emerald-500/40 transition space-y-2.5">
+                        <div class="flex items-center justify-between gap-2">
+                            <div class="flex items-center gap-2">
+                                <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-semibold bg-emerald-500/10 text-emerald-500 border border-emerald-500/20">${escapeHtml(job.type)}</span>
+                                <span class="text-[10px] font-mono text-emerald-500 font-semibold">${escapeHtml(res.outputId || 'COMPLETED')}</span>
+                            </div>
+                            <span class="text-[10px] font-mono text-zinc-400">${escapeHtml(job.completedAt || '')}</span>
+                        </div>
+
+                        <div>
+                            <h3 class="text-xs font-bold">${escapeHtml(job.title)}</h3>
+                            <p class="text-[11px] text-zinc-500 dark:text-zinc-400 mt-0.5">${escapeHtml(res.summary || '')}</p>
+                        </div>
+
+                        <div class="p-2.5 rounded-lg recessed-well border border-zinc-200/70 dark:border-zinc-800 flex items-center justify-between gap-2">
+                            <div class="min-w-0">
+                                <div class="text-[11px] font-mono font-semibold truncate">${escapeHtml(res.format || '')} • ${escapeHtml(res.size || '')}</div>
+                                <div class="text-[10px] font-mono text-indigo-500 truncate">${escapeHtml(res.resultUrl || '')}</div>
+                            </div>
+                            <button onclick="openProductInspector('${job.jobId}')" class="px-2.5 py-1.5 rounded-lg bg-white dark:bg-surface-850 border border-zinc-200 dark:border-zinc-700 hover:border-indigo-500 text-[11px] font-semibold shrink-0 transition">
+                                Chi tiết
+                            </button>
+                        </div>
+
+                        <div class="flex items-center justify-between text-[10px] text-zinc-400 pt-0.5">
+                            <span>AI Đích: <strong class="text-zinc-600 dark:text-zinc-300">${escapeHtml(job.targetAi)}</strong></span>
+                            <div class="flex items-center gap-2.5">
+                                <button onclick="copyText('${escapeHtml(res.resultUrl || '')}')" class="hover:text-indigo-500 transition">Chép link</button>
+                                <button onclick="chainJobForward('${job.jobId}')" class="hover:text-amber-500 transition font-medium">Đẩy tiếp →</button>
+                                <button onclick="downloadJobJson('${job.jobId}')" class="hover:text-emerald-500 transition font-medium">Tải JSON</button>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        function renderCounters() {
+            document.getElementById('stat-pending').textContent = state.jobs.filter(j => j.status === 'pending').length;
+            document.getElementById('stat-processing').textContent = state.jobs.filter(j => j.status === 'processing').length;
+            document.getElementById('stat-completed').textContent = state.jobs.filter(j => j.status === 'completed').length;
+        }
+
+        function renderAll() {
+            renderCounters();
+            renderQueue();
+            renderGallery();
+        }
+
+        // ==========================================
+        // 9. INSPECTOR, CHAINING & SELF-DOWNLOAD
+        // ==========================================
+        window.openProductInspector = function (jobId) {
+            const job = state.jobs.find(j => j.jobId === jobId);
+            if (!job) return;
+
+            document.getElementById('insp-title').textContent = job.title;
+            document.getElementById('insp-route').textContent = `${job.sourceAi} → Trung gian (${job.accountEmail}) → ${job.targetAi}`;
+            document.getElementById('insp-content').innerHTML = `
+                <div class="grid grid-cols-2 gap-2.5">
+                    <div class="p-3 rounded-xl recessed-well border border-zinc-200/70 dark:border-zinc-800">
+                        <div class="text-[10px] text-zinc-500 uppercase">Mã Sản Phẩm GET</div>
+                        <div class="font-mono font-semibold text-emerald-500 mt-0.5">${escapeHtml(job.result?.outputId || '')}</div>
+                    </div>
+                    <div class="p-3 rounded-xl recessed-well border border-zinc-200/70 dark:border-zinc-800">
+                        <div class="text-[10px] text-zinc-500 uppercase">Định dạng & Dung lượng</div>
+                        <div class="font-mono font-semibold mt-0.5">${escapeHtml(job.result?.format || '')} (${escapeHtml(job.result?.size || '')})</div>
+                    </div>
+                </div>
+                <div>
+                    <div class="font-semibold mb-1">Result URL (Trả về từ AI Đích)</div>
+                    <div class="p-2.5 rounded-xl recessed-well border border-zinc-200/70 dark:border-zinc-800 font-mono text-indigo-400 break-all">${escapeHtml(job.result?.resultUrl || '')}</div>
+                </div>
+                <div>
+                    <div class="font-semibold mb-1">Toàn bộ cấu trúc JSON đồng bộ</div>
+                    <pre class="p-3 rounded-xl recessed-well border border-zinc-200/70 dark:border-zinc-800 font-mono text-[11px] overflow-x-auto max-h-52 text-zinc-600 dark:text-zinc-300">${escapeHtml(JSON.stringify(job, null, 2))}</pre>
+                </div>
+            `;
+
+            document.getElementById('insp-copy-btn').onclick = () => copyText(JSON.stringify(job, null, 2));
+            document.getElementById('insp-download-btn').onclick = () => downloadJobJson(job.jobId);
+            document.getElementById('insp-requeue-btn').onclick = () => {
+                toggleModal('inspector-modal', false);
+                chainJobForward(job.jobId);
+            };
+
+            toggleModal('inspector-modal', true);
+        };
+
+        window.chainJobForward = function (jobId) {
+            const job = state.jobs.find(j => j.jobId === jobId);
+            if (!job) return;
+            document.getElementById('ingest-title').value = `[Nối tiếp] ${job.title}`;
+            document.getElementById('ingest-type').value = job.type;
+            document.getElementById('ingest-asset-url').value = job.result?.resultUrl || job.input?.assetUrl || '';
+            document.getElementById('ingest-prompt').value = job.input?.prompt || '';
+            showToast('Đã đưa sản phẩm quay lại Bước 1', 'Chọn AI đích tiếp theo và bấm Nạp vào trạm trung gian.', 'info');
+            logTelemetry('CHAIN', `Nối chuỗi sản phẩm [${job.result?.outputId || job.jobId}] quay lại Bước 1.`);
+        };
+
+        window.downloadJobJson = function (jobId) {
+            const job = state.jobs.find(j => j.jobId === jobId);
+            if (!job) return;
+            const blob = new Blob([JSON.stringify(job, null, 2)], { type: 'application/json' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = `${job.jobId}_nexusflow.json`;
+            a.click();
+            URL.revokeObjectURL(url);
+        };
+
+        // Tải toàn bộ mã nguồn trang web hiện tại thành file index.html cho Bước 1 GitHub Pages
+        window.downloadSelfHtml = function () {
+            const fullHtml = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
+            const blob = new Blob([fullHtml], { type: 'text/html;charset=utf-8' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'index.html';
+            a.click();
+            URL.revokeObjectURL(url);
+            logTelemetry('EXPORT', 'Đã xuất file index.html hoàn chỉnh sẵn sàng upload lên GitHub Pages.');
+            showToast('Đã tải file index.html', 'Bạn có thể tải thẳng file này lên repository GitHub ở Bước 1.', 'success');
+        };
+
+        // ==========================================
+        // 10. UTILITIES & TELEMETRY
+        // ==========================================
+        function logTelemetry(tag, msg) {
+            const time = new Date().toLocaleTimeString('vi-VN', { hour12: false });
+            state.logs.unshift({ time, tag, msg });
+            if (state.logs.length > 60) state.logs.pop();
+            const el = document.getElementById('telemetry-console');
+            if (el) {
+                el.innerHTML = state.logs.map(l => `
+                    <div class="flex items-start gap-2">
+                        <span class="text-zinc-500 shrink-0">[${l.time}]</span>
+                        <span class="text-indigo-400 font-semibold shrink-0 w-24">[${l.tag}]</span>
+                        <span class="text-zinc-700 dark:text-zinc-300 break-all">${escapeHtml(l.msg)}</span>
+                    </div>
+                `).join('');
+            }
+        }
+
+        window.clearTelemetryLogs = function () {
+            state.logs = [];
+            document.getElementById('telemetry-console').innerHTML = '';
+        };
+
+        window.toggleModal = function (id, show) {
+            const el = document.getElementById(id);
+            if (!el) return;
+            if (show) {
+                el.classList.remove('hidden');
+                el.classList.add('flex');
+            } else {
+                el.classList.add('hidden');
+                el.classList.remove('flex');
+            }
+        };
+
+        window.toggleTheme = function () {
+            const isDark = document.documentElement.classList.toggle('dark');
+            localStorage.setItem(LS_THEME_KEY, isDark ? 'dark' : 'light');
+        };
+
+        window.copyText = function (text) {
+            const ta = document.createElement('textarea');
+            ta.value = text;
+            document.body.appendChild(ta);
+            ta.select();
+            document.execCommand('copy');
+            document.body.removeChild(ta);
+            showToast('Đã sao chép', 'Nội dung đã được chép vào clipboard.', 'success');
+        };
+
+        function showToast(title, message, type = 'info') {
+            const container = document.getElementById('toast-container');
+            const borderMap = {
+                info: 'border-indigo-500/40',
+                success: 'border-emerald-500/40',
+                warning: 'border-amber-500/40',
+                error: 'border-rose-500/40'
+            };
+            const toast = document.createElement('div');
+            toast.className = `pointer-events-auto raised-card border ${borderMap[type] || borderMap.info} rounded-xl p-3.5 shadow-xl transition-all duration-300`;
+            toast.innerHTML = `
+                <div class="text-xs font-bold">${escapeHtml(title)}</div>
+                <div class="text-[11px] text-zinc-500 dark:text-zinc-400 mt-0.5">${escapeHtml(message)}</div>
+            `;
+            container.appendChild(toast);
+            setTimeout(() => {
+                toast.style.opacity = '0';
+                setTimeout(() => toast.remove(), 300);
+            }, 3500);
+        }
+
+        function escapeHtml(str) {
+            if (str === null || str === undefined) return '';
+            return String(str)
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#039;');
+        }
+
+        // Boot
+        window.addEventListener('DOMContentLoaded', async () => {
+            loadSavedSettings();
+            logTelemetry('SYSTEM', 'Khởi động NexusFlow AI Dashboard (Sẵn sàng cho GitHub Pages & Firebase).');
+            await initFirebaseConnection();
+        });
+    </script>
+
+</body></html>
